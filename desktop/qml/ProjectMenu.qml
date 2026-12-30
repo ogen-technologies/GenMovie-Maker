@@ -82,6 +82,7 @@ Menu {
         ProjectAction { commandId: "resetLayout" }
         MenuItem { text: qsTr("Commandes…     Ctrl+P"); onTriggered: projectActions.commands.open() }
         ProjectAction { commandId: "help" }
+        ProjectAction { commandId: "about" }
     }
     Menu {
         title: "Langue / Language"

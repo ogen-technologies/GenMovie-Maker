@@ -3,7 +3,9 @@ import copy
 import csv
 from fractions import Fraction
 import json
+import shutil
 import subprocess
+import tomllib
 import unittest
 from pathlib import Path
 from tempfile import TemporaryDirectory
@@ -18,6 +20,7 @@ from native_capture import av_errors, compare_pixels, physical_offsets, visible_
 from ntsc_fixture import PREROLL, PCM, verify_presentation
 from qualify import verify_exports, verify_films, verify_playback
 from signature import check_signer, verify_signature
+from release_info import APP_ID, MANUALS, ROOT, check_guides, release_info
 
 
 def trace(n, gap=0, errors=0, backend="cpu", seed=0):
@@ -52,6 +55,44 @@ def fixture_ntsc():
                 frames=17_983, samples=28_801_572, elapsed_us=1, source_bytes=128,
                 video_frames=[flashes, [f+7 for f in flashes]],
                 audio_samples=[impulses, [a+11_451 for a in impulses]], max_abs_fifths=4527)
+
+
+class TestRelease(unittest.TestCase):
+    def test_workspace_and_public_instructions(self):
+        release = release_info()
+        self.assertEqual(release.version, qualify.VERSION)
+        check_guides(release.version)
+
+    def test_version_drift_is_rejected(self):
+        version = release_info().version
+        meta = f"packaging/{APP_ID}.metainfo.xml"
+        members = tomllib.loads((ROOT / "Cargo.toml").read_text())["workspace"]["members"]
+        with TemporaryDirectory() as work:
+            root = Path(work)
+            for name in ("Cargo.toml", "Cargo.lock", "packaging/control", meta,
+                         "README.md", "README.en.md", "CHANGELOG.md", *MANUALS,
+                         *(f"{m}/Cargo.toml" for m in members)):
+                (root / name).parent.mkdir(exist_ok=True, parents=True)
+                shutil.copyfile(ROOT / name, root / name)
+            self.assertEqual(release_info(root).version, version)
+            check_guides(version, root)
+            for name, old, new in (("Cargo.lock", f'version = "{version}"', 'version = "99.0.0"'),
+                                   (f"{members[0]}/Cargo.toml", "version.workspace = true", 'version = "99.0.0"'),
+                                   ("packaging/control", f"Version: {version}", "Version: 99.0.0"),
+                                   (meta, f'version="{version}"', 'version="99.0.0"'),
+                                   ("README.md", f"_{version}_amd64.deb", "_99.0.0_amd64.deb"),
+                                   ("README.en.md", f"Maker {version}", "Maker 99.0.0"),
+                                   ("README.en.md", "sha256sum -c", "sha256sum"),
+                                   ("docs/GUIDE.md", f"Maker {version}", "Maker 99.0.0"),
+                                   ("CHANGELOG.md", f"## {version}", "## 99.0.0")):
+                with self.subTest(file=name):
+                    path = root / name
+                    original = path.read_text()
+                    self.assertIn(old, original)
+                    path.write_text(original.replace(old, new, 1))
+                    with self.assertRaises(SystemExit):
+                        check_guides(release_info(root).version, root)
+                    path.write_text(original)
 
 
 class TestQualification(unittest.TestCase):

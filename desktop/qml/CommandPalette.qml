@@ -49,6 +49,7 @@ Item {
         motion: ["",qsTr("Ouvrir la démo Mouvement"), () => pages.confirmChange("motion")],
         horizon: ["",qsTr("Ouvrir la démo Horizon"), () => pages.confirmChange("demo")],
         help: ["F1",qsTr("Raccourcis clavier"), () => pages.showHelp()],
+        about: ["",qsTr("À propos de GenMovie Maker"), () => pages.showAbout()],
         resetLayout: ["",qsTr("Rétablir cette disposition"), () => app.loadLayout(app.layoutIndex, true)]
     })
     readonly property var actions: Object.values(projectCommands).concat([

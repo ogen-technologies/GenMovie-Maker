@@ -326,7 +326,7 @@ dependencies = [
 
 [[package]]
 name = "genmovie-maker"
-version = "0.12.0"
+version = "1.2.0"
 dependencies = [
  "cxx",
  "cxx-qt",
@@ -344,7 +344,7 @@ dependencies = [
 
 [[package]]
 name = "genmovie-render"
-version = "0.12.0"
+version = "1.2.0"
 dependencies = [
  "gm-core",
  "gm-media",
@@ -366,7 +366,7 @@ dependencies = [
 
 [[package]]
 name = "gm-composite"
-version = "0.12.0"
+version = "1.2.0"
 dependencies = [
  "ab_glyph",
  "gm-core",
@@ -374,7 +374,7 @@ dependencies = [
 
 [[package]]
 name = "gm-core"
-version = "0.12.0"
+version = "1.2.0"
 dependencies = [
  "serde",
  "serde_json",
@@ -382,7 +382,7 @@ dependencies = [
 
 [[package]]
 name = "gm-media"
-version = "0.12.0"
+version = "1.2.0"
 dependencies = [
  "gm-composite",
  "gm-core",
@@ -394,7 +394,7 @@ dependencies = [
 
 [[package]]
 name = "gm-store"
-version = "0.12.0"
+version = "1.2.0"
 dependencies = [
  "gm-core",
  "serde",

@@ -1,6 +1,6 @@
 # Vérifier un raccord et exporter un extrait
 
-Ouvrez **Mouvement** avec `./run.sh --motion` depuis `app/`. Le raccord
+Ouvrez **Projet → Démonstrations → Mouvement**. Le raccord
 entre les deux paysages se trouve à quatre secondes, à l’image 100.
 L’image 0 est la première du film.
 
@@ -19,7 +19,7 @@ L’image 0 est la première du film.
    contrôlez la destination et confirmez. Vous pouvez effacer la plage
    avec **Alt+X** après confirmation. Le rendu conserve les 50 images.
 
-![Plage de travail dans la démo Mouvement, avant ajustement](plage-0.12.png)
+![Plage de travail dans la démo Mouvement, avant ajustement](plage.png)
 
 ## Ajuster sans déplacer les plans
 
@@ -51,7 +51,7 @@ Matroska sans perte produit à l’étape 4 sur la démo Mouvement inchangée,
 remplacez le nom du fichier dans cette commande.
 
 ```sh
-./target/release/genmovie-render verify --motion --start 75 --end 125 --input "Extrait.mkv"
+genmovie-render verify --motion --start 75 --end 125 --input "Extrait.mkv"
 ```
 
 Le contrôle attend 50 images et 96 000 trames stéréo à 48 kHz. Le

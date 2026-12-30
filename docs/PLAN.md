@@ -1,16 +1,23 @@
-# GenMovie Maker · plan de passage à la 1.0.0 stable
+# GenMovie Maker 1.2.0 · plan de qualification
 
-**Mise à jour du 30 décembre 2026 · préversion 0.12.0.**
-La priorité reste de pouvoir interrompre un montage, le rouvrir, retrouver
-ses originaux et l’exporter sans perdre une image, une clé ou une édition.
-Les résultats de la [campagne 0.12.0](docs/VALIDATION.md) et les
-[décisions d’intégration](docs/DECISIONS.md) complètent le diagnostic
-initial de la section 1. Les chemins et commandes partent de `app/`.
+**30 décembre 2026** · La 1.2.0 est une version de développement.
+Le [registre de la campagne](VALIDATION.md) décrit les mesures propres
+à cette version. Les résultats des anciennes versions servent à la
+comparaison. Les commandes de développement partent de la racine du dépôt,
+dans le dossier contenant `Cargo.toml`.
 
-### Avancement des lots
+## État actuel
+
+La 1.2.0 aligne les versions du studio, de la CLI, du paquet et des deux
+guides. La fenêtre À propos permet de relever la version d’un poste sans
+terminal. Le statut de qualification dépend des essais sur les exécutables
+livrés. Les [critères de sortie](STABILISATION.md) et la
+[procédure native](RECETTE-NATIVE.md) décrivent les étapes restantes.
+
+### Référence logicielle antérieure
 
 La 0.12.0 complète les lots 3.2 et 3.3. Un monteur peut
-[marquer un plan, contrôler le raccord et livrer un extrait](docs/PLAGE.md)
+[marquer un plan, contrôler le raccord et livrer un extrait](PLAGE.md)
 sans découper le projet. Un neuvième film vérifie la même portion dans
 la fenêtre, au rendu et dans le film entier. Les tests incluent une image
 seule en fin de séquence, une zone vide et un projet en lecture seule.
@@ -18,13 +25,13 @@ seule en fin de séquence, une zone vide et un projet en lecture seule.
 La campagne finale de la 0.12.0 valide la lecture à temps de 1 500 images
 sur 1 500, la parité des neuf films et dix MP4 identiques. Le p95 du
 geste sur 2 000 plans vaut 6,454 ms. Celui de la recherche dans le
-proxy UHD atteint 69,504 ms. Le [contrôle complémentaire](docs/VALIDATION.md#contrôle-complémentaire-de-la-recherche-uhd)
+proxy UHD atteint 69,504 ms. Le [contrôle complémentaire](VALIDATION-0.12.md#contrôle-complémentaire-de-la-recherche-uhd)
 alterne le pilote courant et celui de la 0.11.1. La recherche de modèles
 est désormais éprouvée en français et en anglais à 680 × 450.
 
 La 0.11.1 traite la régression de recherche UHD signalée dans le
-[registre 0.11.0](docs/VALIDATION-0.11.md). À pilote équivalent,
-l’[essai croisé](docs/VALIDATION-0.11.1.md#comparaison-complémentaire-des-recherches-uhd)
+[registre 0.11.0](VALIDATION-0.11.md). À pilote équivalent,
+l’[essai croisé](VALIDATION-0.11.1.md#comparaison-complémentaire-des-recherches-uhd)
 mesure un p95 de 70,460 ms contre 79,830 ms sur le témoin. La médiane
 de retour à l’original passe de 484,583 à 222,187 ms. Les pixels des
 vingt retours correspondent au rendu de référence. Surveiller les cinq
@@ -34,25 +41,25 @@ La prochaine étape sur le même poste Ubuntu est la campagne Intel et
 ALSA. Reprendre le dossier logiciel de la préversion, alterner les cinq
 paires de passages et archiver les écarts par rapport au CPU. Contrôler
 ensuite la reprise sur volume jetable et l’intégration GNOME avant de
-figer le candidat. La [procédure](docs/RECETTE-NATIVE.md) précise les
+figer le candidat. La [procédure](RECETTE-NATIVE.md) précise les
 conditions de reprise et les preuves à conserver.
 
-| Lot | Intégration dans la 0.12.0 | Contrôle restant avant la 1.0 |
+| Lot | Intégration reprise dans la 1.2.0 | Contrôle restant avant qualification |
 |---|---|---|
 | 1.1 | Ouverture en arrière-plan, décision sur les originaux avant abandon du journal, annulation et libération du verrou | Coupure et redémarrage sur volume jetable, montée en charge sur support lent |
 | 1.2 | Capacité au contrôle, à la mise en file et au départ, estimation par profil et contrôles sur descripteur | Panne réelle du volume pendant le vidage, contrôle sur quota utilisateur |
 | 1.3 | Invalidation des tâches et des erreurs tardives, publication de la paire, composition CPU de secours | Perte de contexte et comparaison des couleurs sur la surface Intel |
 | 2.1 | Cache borné, priorité au chutier, enveloppe indépendante, résolution du 513ᵉ média après déplacement | Mesurer de grandes collections de fichiers distincts et les décodages très longs |
 | 2.2 | Primaires, plage, transfert, alpha et proportions testés sur mires, nouvelles recettes de proxy | Confronter les profils aux rushes du poste et comparer libav avec un SDK équipé |
-| 2.3 | Pilote QtTest séparé, témoin NTSC autonome, cinq durées par recherche et reprise des preuves | Recueillir les dix passages et les traces du poste. Voir la [recette native](docs/RECETTE-NATIVE.md) |
+| 2.3 | Pilote QtTest séparé, témoin NTSC autonome, cinq durées par recherche et reprise des preuves | Recueillir les dix passages et les traces du poste. Voir la [recette native](RECETTE-NATIVE.md) |
 | 3.1 | DF/NDF dans la fenêtre et la CLI, refus de soumission structurés, collage transactionnel des effets | Élargir la localisation des causes techniques internes |
 | 3.2 | Choix des calques, réglage de la plage au clavier, poignées de règle, contrôle de la pile et retours de focus | Parcours Orca et pavé tactile sous Wayland et X11 |
 | 3.3 | Scénario Qt continu, reliaison d’un portrait VFR, contrôle de l’onde, comparaison des extraits et du rendu complet | Vérifier le son entendu, la présentation à l’écran et les actions au clavier sur le bureau |
 
 Après les essais du poste, consigner les écarts et corriger toute régression.
-Construire ensuite un candidat 1.0 distinct et répéter la campagne sur ses
+Construire ensuite un candidat stable distinct et répéter la campagne sur ses
 octets exacts. La signature et une éventuelle publication restent des
-opérations séparées. Les neuf études prévues après la 1.0 restent hors de
+opérations séparées. Les neuf études prévues après qualification restent hors de
 ce périmètre.
 
 | Pour décider | Section |
@@ -68,10 +75,10 @@ ce périmètre.
 
 État relevé avant l’intégration des lots de la 0.11.0.
 
-La révision locale `44d50ea99ff570839b1253ea88dd5441553630dd` porte le message
-`v1.0.0-stable`. Il n’y a aucune étiquette Git locale. Cargo, la CLI,
-Debian et AppStream identifient la **0.10.0** en développement. Conserver
-l’historique et réserver l’étiquette `v1.0.0` au candidat qualifié.
+Au moment de la revue initiale, le message Git annonçait une version
+stable alors que Cargo, la CLI, Debian et AppStream indiquaient la
+**0.10.0** en développement. La 1.2.0 contrôle ces métadonnées et les
+guides avant livraison. Les valeurs de cette section restent historiques.
 
 | Vérification de cette revue | Résultat |
 |---|---|
@@ -83,10 +90,10 @@ l’historique et réserver l’étiquette `v1.0.0` au candidat qualifié.
 | Qualification logicielle enregistrée | Les sept traces et les exécutables de production correspondent au code |
 | Qualification complète | Arrêt attendu sur `cpu-1.json` absent. Ni `/dev/dri` ni `/dev/snd` ne sont exposés dans cette session |
 
-Le [registre de la 0.10.0](docs/VALIDATION-0.10.md) rapporte 344 tests Rust
+Le [registre de la 0.10.0](VALIDATION-0.10.md) rapporte 344 tests Rust
 ordinaires et sept essais complémentaires, huit films sans perte, 56
 comparaisons du moniteur, 30 cycles et dix exports MP4. Cette revue a relu
-les preuves existantes. La campagne complète devra être rejouée sur la 1.0.
+les preuves existantes. La campagne complète devra être rejouée sur chaque candidat.
 
 | Indicateur | Référence logicielle 0.10.0 | Condition de passage à vérifier sur la cible |
 |---|---:|---|
@@ -102,7 +109,7 @@ les preuves existantes. La campagne complète devra être rejouée sur la 1.0.
 26.04 LTS amd64, en français et anglais, hors connexion, en SDR Rec.709.
 Préserver le dossier projet, la CLI, le logo, la barre de titre et
 l’identifiant `io.github.ogen_technologies.genmoviemaker`.
-Les [neuf études](docs/STABILISATION.md)
+Les [neuf études](STABILISATION.md)
 restent après la sortie. Cela comprend stabilisation, suivi de points,
 rotoscopie, multicaméra, animation par caractère, bruitage en direct, HDR,
 profondeur 2,5D et OTIO.
@@ -142,8 +149,8 @@ Les numéros renvoient aux travaux de la section suivante.
 | 4 · Candidat | Revue croisée des données | Mesures et pression sur les ressources | Paquet et répétition de la procédure | Revue sur code figé, aucun défaut bloquant ouvert |
 | 5 · Poste équipé | Un opérateur pilote les essais | Relecture des acquisitions | Relecture du paquet | Un seul essai lourd à la fois, chaque preuve est rattachée au candidat |
 
-Avant chaque étape, inscrire les interfaces dans [DECISIONS.md](docs/DECISIONS.md)
-et le scénario dans [VALIDATION.md](docs/VALIDATION.md). L’intégrateur
+Avant chaque étape, inscrire les interfaces dans [DECISIONS.md](DECISIONS.md)
+et le scénario dans [VALIDATION.md](VALIDATION.md). L’intégrateur
 assemble les changements communs à `desktop/src/session.rs`, `actions.rs`,
 `host.cpp`, `Main.qml` et aux scripts de qualification. Un autre agent
 relit le résultat avec un cas contradictoire. Le suivi indique pour chaque
@@ -305,7 +312,7 @@ L’accélération de décodage VA-API et le GPU dédié sont des essais sépar�
 | `scripts/check-playback.py` génère du 25 i/s pendant au plus 120 s. Le témoin NTSC de `media/tests/ntsc_media.rs` détruit ses sources après essai | Partager un générateur temporaire de projet NTSC autonome, lisible par le studio et la CLI. Prévoir préroulage et repères séparables pour les deux pistes | Retrouver 300 coupes, 20 titres, 17 983 images utiles et 28 801 572 trames PCM, avec un oracle indépendant pour les 120 couples flash et impulsion |
 | `scripts/qualify.py` lit des totaux et constats saisis par l’opérateur | Relier la campagne à l’adaptateur réellement actif, au noyau, pilote, écran, alimentation, quantum audio et méthode d’acquisition. Recalculer les écarts depuis les relevés bruts. Séparer mesures et observations humaines | Refuser une capture vide, des positions différentes, un pilote logiciel, un profil changé, un relevé réutilisé et une série partielle |
 | Les publications finales et natives créent plusieurs liens successifs | Publier par lot complet ou permettre une reprise vérifiant chaque fichier. Conserver les traces déjà validées et refuser tout fichier étranger | Interrompre entre deux publications de fichiers et reprendre sans remplacement. Tester aussi une interruption entre deux passages physiques |
-| Les simulations dpkg s’arrêtent à la 0.9.0, les observations demandent la mise à niveau 0.4 | Ajouter le trajet 0.10.0 vers 1.0.0 et son projet Bibliothèque. Relier la version initiale, les projets et le paquet essayé au relevé | Préserver les trajets 0.4, 0.7, 0.8 et 0.9 puis vérifier la dernière préversion, le retrait et la réinstallation |
+| Les simulations dpkg s’arrêtent à la 0.9.0, les observations demandent la mise à niveau 0.4 | Ajouter le trajet 0.10.0 vers 1.2.0 et son projet Bibliothèque. Relier la version initiale, les projets et le paquet essayé au relevé | Préserver les trajets 0.4, 0.7, 0.8 et 0.9 puis vérifier la dernière préversion, le retrait et la réinstallation |
 
 ### 3.1 · Temps de montage et commandes
 
@@ -376,8 +383,8 @@ mires de référence puis le trajet avec source VFR réellement déplacée.
    une vérification automatique à chaque intégration, avec formatage,
    Clippy, tests métier hors affichage, contrats, tests Python et traductions.
    Réserver les essais lourds à une file sérialisée.
-4. Fixer la version interne finale `1.0.0` dans Cargo, le verrou, la CLI,
-   le contrôle Debian et la nouvelle entrée stable AppStream. Finaliser
+4. Vérifier la version `1.2.0` dans Cargo, le verrou, les deux exécutables,
+   Debian et AppStream. Conserver le statut de développement avant validation. Finaliser
    guides FR/EN, notes de version, compatibilité, limites et récupération.
    Utiliser un dossier de livraison isolé par tentative et une référence
    Git immuable. Le statut public reste en attente de qualification.
@@ -411,18 +418,19 @@ Les commandes ci-dessous incluent les extensions du lot 2.3. Utiliser un dossier
 la même cible Cargo et le même répertoire de travail durant la campagne.
 
 ```sh
-python3 -B ../outils/verifier.py
+python3 -B scripts/release_info.py
 RUST_TEST_THREADS=3 python3 -B scripts/qualify.py --prepare mesures-1-essai-01
 python3 -B scripts/qualify.py --finish mesures-1-essai-01
 python3 -B scripts/qualify.py --software mesures-1-essai-01
 python3 -B scripts/package.py --proof mesures-1-essai-01
-python3 -B scripts/check-upgrade.py
 ```
 
-Le vérificateur indépendant exige le dossier d’origine avec `outils/` et
-`contrats/`. Les simulations attendent les paquets historiques et leurs
-empreintes dans `dist/`. Conserver les preuves hors des fichiers produits
-par `scripts/sources.py` et du suivi Git.
+Deux contrôles d’intégration supplémentaires utilisent des ressources
+conservées en dehors d’un clone neuf. Les mainteneurs disposant du dossier de
+conception peuvent vérifier les oracles avec `python3 -B ../outils/verifier.py`.
+La simulation `python3 -B scripts/check-upgrade.py` utilise les paquets historiques
+et leurs empreintes dans `dist/`. Conserver les preuves hors de l’archive
+produite par `scripts/sources.py` et du suivi Git.
 
 La préparation exécute formatage, lint, tests Rust et Python, catalogue
 anglais, mesures, gestes, films et recherches. Elle restaure les exécutables
@@ -479,7 +487,7 @@ que la matrice de prise en charge n’a pas été modifiée explicitement.
    et réinstallation. Vérifier les projets et médias par empreinte. Tester
    la reprise après coupure contrôlée et redémarrage sur le volume d’essai.
 
-Rassembler les dix traces natives et les [observations attendues](docs/STABILISATION.md)
+Rassembler les dix traces natives et les [observations attendues](STABILISATION.md)
 dans le dossier de qualification. Joindre les références des acquisitions,
 les versions des outils, les écarts et la décision sur chaque anomalie.
 Conserver hors de la distribution les chemins personnels, prises privées et
@@ -510,11 +518,11 @@ Le manifeste signé actuel couvre le paquet et l’archive. Prévoir un bilan
 de qualification expurgé signé séparément, mentionnant les empreintes des
 deux fichiers, la révision Git, les résultats et les limites. Vérifier
 les sources extraites, le paquet, les notices et les signatures depuis
-un environnement indépendant. Associer ensuite `v1.0.0` à la révision
+un environnement indépendant. Associer ensuite l’étiquette de version à la révision
 exacte validée et publier seulement sur autorisation.
 
 **Si un défaut critique est découvert après diffusion**, suspendre la
 diffusion concernée, conserver les rapports et la dernière version testée.
 Vérifier la compatibilité des projets avant tout retour à une version
 antérieure. Restaurer sur copie si nécessaire. Livrer le correctif sous
-une nouvelle version avec ses propres preuves, sans remplacer la 1.0.0.
+une nouvelle version avec ses propres preuves, sans remplacer la livraison précédente.

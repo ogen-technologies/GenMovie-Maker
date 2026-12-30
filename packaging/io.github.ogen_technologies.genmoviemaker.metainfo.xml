@@ -12,12 +12,19 @@
     <p>Use the built-in eight-second project to explore editing, then export your own work as a video file.</p>
     <p xml:lang="fr">Explorez le montage avec le projet intégré de huit secondes, puis exportez votre travail dans un fichier vidéo.</p>
   </description>
-  <url type="homepage">https://github.com/ogen-technologies</url>
+  <url type="homepage">https://github.com/ogen-technologies/GenMovie-Maker</url>
+  <url type="bugtracker">https://github.com/ogen-technologies/GenMovie-Maker/issues</url>
   <launchable type="desktop-id">io.github.ogen_technologies.genmoviemaker.desktop</launchable>
   <developer id="io.github.ogen_technologies"><name>OGEN</name></developer>
   <provides><binary>genmovie-maker</binary><binary>genmovie-render</binary></provides>
   <content_rating type="oars-1.1"/>
   <releases>
+    <release version="1.2.0" date="2026-12-30" type="development">
+      <description>
+        <p>Find the version in the About dialog or with genmovie-maker --version. Follow the new French and English guides to install the editor and export your first movie.</p>
+        <p xml:lang="fr">Retrouvez la version dans la fenêtre À propos ou avec genmovie-maker --version. Les nouveaux guides en français et en anglais expliquent l’installation et la création d’un premier film.</p>
+      </description>
+    </release>
     <release version="0.12.0" date="2026-12-30" type="development">
       <description>
         <p>Mark a clip, fine-tune its in and out points, play the range once or on a loop and export the same frames.</p>

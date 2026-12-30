@@ -5,3 +5,7 @@
 
 __pycache__/
 *.pyc
+
+# Campagnes locales et captures de validation
+/mesures/
+/mesures-*/

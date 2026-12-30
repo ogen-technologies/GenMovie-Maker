@@ -10,7 +10,8 @@ from notices import ROOT
 
 # Liste positive. Ne jamais inclure les projets, caches, captures d'utilisateur
 # ou archives de versions précédentes dans une distribution.
-TOP = ("Cargo.toml","Cargo.lock","rust-toolchain.toml","README.md","COPYING","run.sh",".gitignore")
+GUIDES = ("README.md", "README.en.md", "CONTRIBUTING.md", "CHANGELOG.md")
+TOP = ("Cargo.toml", "Cargo.lock", "rust-toolchain.toml", *GUIDES, "COPYING", "run.sh", ".gitignore")
 SOURCES = ("core","store","composite","media","desktop","render-cli","resources","packaging","docs","scripts")
 EXTENSIONS = {".toml",".rs",".cpp",".h",".qml",".js",".svg",".ts",".frag",".qsb",".vert",".json",
               ".py",".md",".txt",".png",".ttf",".xml",".desktop"}
@@ -23,6 +24,14 @@ def inputs():
                 raise SystemExit(f"Lien interdit dans les sources {path.name}")
             if path.is_file() and (path.suffix in EXTENSIONS or path.name=="control"):
                 yield path
+
+def documentation():
+    """Conserver les chemins relatifs des guides et les seuls fichiers distribués."""
+    for path in inputs():
+        relative = path.relative_to(ROOT)
+        if relative.parts[0] == "docs" or str(relative) in (*GUIDES, "COPYING"):
+            yield relative
+
 
 def archive(target, prefix, epoch):
     with target.open("xb") as file, gzip.GzipFile(filename="", fileobj=file, mode="wb",mtime=epoch) as zipfile:

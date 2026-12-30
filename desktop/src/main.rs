@@ -12,9 +12,17 @@ use cxx_qt_lib::{QGuiApplication, QQmlApplicationEngine, QString, QUrl};
 use std::process::ExitCode;
 
 fn main() -> ExitCode {
+    // Interroger la version ne doit pas nécessiter de session graphique.
+    if std::env::args_os()
+        .nth(1)
+        .is_some_and(|arg| arg == "--version" || arg == "-V")
+    {
+        println!("genmovie-maker {}", env!("CARGO_PKG_VERSION"));
+        return ExitCode::SUCCESS;
+    }
     if std::env::args_os().any(|a| a == "--help" || a == "-h") {
         println!(
-            "genmovie-maker [--demo | --motion | --multitrack | --portrait | --project DOSSIER] [--language fr|en] [--compositor cpu|qrhi] [--screenshot CAPTURE.png]"
+            "genmovie-maker [--version] [--demo | --motion | --multitrack | --portrait | --project DOSSIER] [--language fr|en] [--compositor cpu|qrhi] [--screenshot CAPTURE.png]"
         );
         return ExitCode::SUCCESS;
     }

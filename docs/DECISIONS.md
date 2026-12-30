@@ -1110,3 +1110,31 @@ nom, puis les synonymes et enfin les descriptions. La normalisation
 des accents et des séparateurs ne change ni les libellés affichés,
 ni les clés des projets. Un parcours Qt en anglais couvre désormais
 cette recherche, les gestes et le retour du focus dans la petite fenêtre.
+
+## 1.2.0 · numérotation et documentation publique du 30 décembre 2026
+
+La version de référence vient de `workspace.package.version`. Les six
+composants l’héritent. Le studio fournit cette valeur à Qt et à sa commande
+`--version` sans exiger d’affichage. La fenêtre À propos lit directement
+`Qt.application.version`. Le moteur de rendu suit la même version Cargo.
+L’identité du lanceur, l’icône, le format de projet et la version de
+l’interface QML restent inchangés. Le champ `Version=1.5` du fichier
+`.desktop` décrit le format de cette entrée de bureau.
+
+Le contrôle `scripts/release_info.py` rapproche le verrou, les manifestes
+locaux, Debian, AppStream, les titres des manuels, les notes de version et
+les commandes de vérification et d’installation des deux README. Le paquet
+extrait est à nouveau interrogé sur la version de ses deux exécutables.
+Les tests introduisent volontairement une divergence pour chaque source.
+Les scripts conservent les exigences de signature et de preuve des
+livraisons stables. La 1.2.0 est marquée `development` dans AppStream.
+
+Les pages d’accueil suivent le parcours d’un utilisateur du paquet.
+Le manuel, les guides de contribution et les notes de version sont livrés
+dans le dépôt, l’archive des sources et le paquet. Le paquet reprend les
+documents inclus dans l’archive et préserve leurs chemins relatifs.
+La vérification compare les octets de chaque fichier, y compris les
+captures et les exemples de montage fournis sous `docs/`.
+Un clone neuf ne dépend plus des projets
+préparés dans le dossier local `dist/`. Les mesures historiques gardent le
+numéro des exécutables essayés et sont distinctes du nouveau registre.

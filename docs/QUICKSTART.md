@@ -1,4 +1,6 @@
-# GenMovie Maker 0.12.0 · Quick start
+# GenMovie Maker 1.2.0 · Editing guide
+
+[Install and make your first video](../README.en.md) · [Guide en français](GUIDE.md)
 
 Launch `genmovie-maker --language en --multitrack` after installing the Ubuntu
 package, or `./run.sh --language en --multitrack` from the built workspace.
@@ -61,7 +63,10 @@ Use **F6** and **Shift+F6** to cycle between panels.
 
 To try the finished example, copy [Sequence.json](Sequence.json) into a new
 folder as `project.json`. Open the folder in the editor. Its two instances
-are already independent and all media are generated locally.
+are already independent and all media are generated locally. This example
+uses an older format and opens read-only. Choose **Save a copy…** and select
+another empty folder to edit it. The Ubuntu package includes both sample
+projects under `/usr/share/doc/genmovie-maker/docs/`.
 
 Open **Superposition**, go to frame 80 and use **Ctrl+P** to find
 **Compositions**. Choose **New composition → Nest timeline**. Click
@@ -98,9 +103,10 @@ the arrow keys to step. Forward playback monitors source audio when available.
 
 ## Animate a subject or style a shot
 
-To try all 30 examples, run `./run.sh --language en --project dist/Bibliotheque`
-from the local workspace. Alternatively, copy the [sample project](Bibliotheque.json)
-to a new empty folder as `project.json` and open that folder. Each example
+To try all 30 examples, copy the [sample project](Bibliotheque.json)
+into a new folder as `project.json` and open that folder with **Ctrl+O**.
+The Ubuntu package also includes the JSON examples in
+`/usr/share/doc/genmovie-maker/docs/`. Each example
 lasts two seconds. The captions are part of the French sample project.
 
 Select a clip, a title or a shape and press **Ctrl+M** to open **Presets**.
@@ -116,7 +122,7 @@ For a clip, try **Color** or **Film**. Compare the sample scene with
 **Original**, set the amount and choose **Add effect** to see it on your
 own footage. Motion presets, grain, dust, light leaks and the anamorphic
 flare have a sample timeline. Color previews are still images. The
-[French guide](EFFETS.md) covers all 30 additions.
+[French guide](EFFETS.md) covers all 35 presets.
 
 Open the clip inspector and select **Effects** to edit the stack. Add up to
 eight corrections, drag the value or enter it directly, bypass one correction
@@ -124,7 +130,7 @@ or change the order. The stack follows the clip through cuts and nested edits.
 
 ## Reframe for another screen
 
-Open the **Portrait** demo or run `./run.sh --language en --portrait`.
+Open the **Portrait** demo or run `genmovie-maker --language en --portrait`.
 Press **Ctrl+Shift+R** to open **Output versions**. Use **Page Up** and
 **Page Down** to visit the framing keyframes at 25 and 75. Drag the crop
 or resize it from its lower right corner. **Esc** cancels a drag and
@@ -154,7 +160,7 @@ command collects the referenced media. Projects from 0.1 through 0.9 open
 read-only and can be saved as new schema 7 copies in a separate directory.
 After a crash, reopen the folder to recover the latest valid revision.
 
-Projects from 0.10, 0.11 and 0.12 share schema 7. Opening a project checks its
+Projects from 0.10, 0.11, 0.12 and 1.2 share schema 7. Opening a project checks its
 source paths and available fingerprints in the background. **Cancel** keeps
 the previous project open. For missing or changed files, select an item and
 click **Locate…** to open the project and choose the matching file. Save
@@ -169,11 +175,12 @@ Press **X** to mark the clip at the playhead on the active track. Use
 **Ctrl+Left** or **Ctrl+Right** to reach adjacent edit points, or set
 **I** and **O** directly. **O** includes the current frame. Drag either
 ruler handle or press **Ctrl+Shift+G** to enter frame numbers or timecodes.
-Try frames **75** through **124** in the Motion demo at 25 fps. This gives
-two seconds across the edit at frame 100. **Shift+X** fits the range.
+Open **Project → Demos → Mouvement** and try frames **75** through **124**
+at 25 fps. This gives two seconds across the edit at frame 100.
+**Shift+X** fits the range.
 **Shift+I** and **Shift+O** jump to its first and last frames.
 
-![Work range on a small screen](range-en-0.12.png)
+![Work range on a small screen](range-en.png)
 
 Press **Shift+Space** to play once or **Ctrl+Shift+Space** to loop.
 **K** pauses in place. **Space** during playback returns to the original
@@ -194,5 +201,5 @@ Run `genmovie-render --language en --help` for the English command guide.
 JSON output is independent of the language. Some details in engine and
 library diagnostics remain in French. This development release has been tested
 offscreen on the CPU. Physical display, GPU and audio tests remain open.
-See [build instructions](../README.md), [results](VALIDATION.md) and
+See [installation](../README.en.md), [build instructions](../CONTRIBUTING.md#building-from-source), [results](VALIDATION.md) and
 [third-party notices](DEPENDANCES.md).

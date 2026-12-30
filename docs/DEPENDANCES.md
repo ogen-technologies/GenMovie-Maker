@@ -2,7 +2,7 @@
 
 Le code original de GenMovie Maker est sous GPL-3.0-only. Le texte complet
 est livré dans COPYING. Chaque composant tiers et chaque ressource conserve
-sa licence. Les versions 0.x sont des paquets d’essai.
+sa licence.
 
 Le logo vectoriel `desktop/qml/GenMovie.svg` est une création originale sous
 GPL-3.0-only. La fenêtre Qt et le lanceur utilisent le même dessin.

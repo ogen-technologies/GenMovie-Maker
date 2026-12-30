@@ -1,9 +1,10 @@
-# GenMovie Maker · qualification de la version 1.0
+# GenMovie Maker · qualification de la version 1.2.0
 
-La version 0.12.0 est une préversion locale. L’éditeur utilise Qt Quick,
+La version 1.2.0 est en développement. L’éditeur utilise Qt Quick,
 le moteur Rust, le compositeur CPU, FFmpeg et une horloge ALSA quand une
 sortie est disponible. La [recette logicielle](VALIDATION.md) décrit les
-mesures sur CPU. Les contrôles physiques et la signature restent ouverts.
+mesures sur CPU. Les contrôles physiques et la signature restent ouverts. Le
+[plan détaillé](PLAN.md) présente les critères par domaine.
 
 ## Critères et suites
 
@@ -47,7 +48,7 @@ de recette. Consigner le compositeur, les écrans, leur échelle et les résulta
 
 ## Dossier de mesures
 
-Depuis `app/`, avec les outils du [guide](../README.md), choisir un nom
+Depuis la racine du dépôt, avec les outils du [guide](../CONTRIBUTING.md), choisir un nom
 de dossier neuf. L’enregistrement exécute la suite logicielle complète,
 rétablit les exécutables de livraison et crée le relevé pour ce code.
 
@@ -102,8 +103,7 @@ incompatible avec le temps de publication. Les valeurs sont tronquées à la
 microseconde sur les bornes, puis comparées au total arrondi par Qt.
 Un seul écart de 1 µs est donc admis sur la somme. Le pilote attend
 `frameSwapped` sans suspendre le traitement des événements de la fenêtre.
-Voir le [registre des essais](VALIDATION.md) pour la comparaison avec le
-pilote historique.
+Voir la [comparaison avec le pilote historique](VALIDATION-0.12.md#contrôle-complémentaire-de-la-recherche-uhd).
 
 ## Mesures sur le poste équipé
 
@@ -146,10 +146,10 @@ Vérifier l’empreinte publique complète par un canal indépendant. Aucun
 script ne téléverse le paquet, ne demande une clé privée ni ne procède à
 une installation sur la machine hôte.
 
-## Après la 1.0 · neuf études
+## Après la qualification · neuf études
 
-La 1.0 vise le périmètre « version utilisable ». Les neuf études ci-dessous
-sont reportées après cette version. Pour chaque sujet, conserver un fichier
+La 1.2.0 vise le périmètre « version utilisable ». Les neuf études ci-dessous
+restent reportées après la qualification sur le poste de référence. Pour chaque sujet, conserver un fichier
 de référence, un rendu CPU, les mesures du coût mémoire et temporel, le
 comportement sur média absent et les effets sur la compatibilité des projets.
 

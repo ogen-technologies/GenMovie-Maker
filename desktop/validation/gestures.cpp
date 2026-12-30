@@ -329,6 +329,12 @@ class Pilot final {
         read("activateProject('motion'); changeLayout(0); seek(50)");
         QTest::qWait(100);
         if (!checkTitleGeometry() || !check("state.frame===50 && !state.dirty")) return false;
+        read("dialogs.showAbout()");
+        if (!waitFor("dialogs.modalActive && dialogs.page==='info' && Qt.application.version.length>0"
+                     " && dialogs.heading==='GenMovie Maker '+Qt.application.version"
+                     " && dialogs.message.includes('GPL-3.0-only')")) return false;
+        key(Qt::Key_Escape);
+        if (!waitFor("!dialogs.modalActive && !state.dirty && state.frame===50")) return false;
         key(Qt::Key_M, Qt::ControlModifier);
         if (!waitFor("creative.visible && textFocus && !shortcutsAvailable")) return false;
         key(Qt::Key_Down);

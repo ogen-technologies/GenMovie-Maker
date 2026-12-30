@@ -5,12 +5,11 @@ from pathlib import Path
 import subprocess
 import sys
 import tempfile
-import tomllib
-import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
 
 sys.dont_write_bytecode = True
-from package import APP_ID, ROOT, DIST, publish
+from package import ROOT, DIST, publish
+from release_info import release_info, check_guides
 
 from sources import archive, checksum
 from signature import fingerprint, verify_signature
@@ -23,16 +22,16 @@ def main():
     args=parser.parse_args()
     if args.key:
         args.key = fingerprint(args.key)
-    version=tomllib.loads((ROOT/"Cargo.toml").read_text())["workspace"]["package"]["version"]
-    entry=ET.parse(ROOT/"packaging"/(APP_ID+".metainfo.xml")).find("releases/release")
-    if version!=entry.get("version") or (not args.source_only and os.getenv("GITHUB_REF_NAME","v"+version)!="v"+version):
+    release = release_info()
+    version = release.version
+    check_guides(version)
+    if not args.source_only and os.getenv("GITHUB_REF_NAME", "v"+version) != "v"+version:
         raise SystemExit("Étiquette ou métadonnées incompatibles.")
-    stable = entry.get("type") == "stable" or version == "1.0.0"
-    if not args.source_only and stable and (not args.key or not args.proof):
+    if not args.source_only and release.stable and (not args.key or not args.proof):
         raise SystemExit("Une version stable requiert --key et --proof.")
     if not args.source_only and args.proof:
         subprocess.run([sys.executable, ROOT/"scripts/qualify.py", args.proof], check=True)
-    epoch=int(datetime.fromisoformat(entry.get("date")).replace(tzinfo=timezone.utc).timestamp())
+    epoch=int(datetime.combine(release.day, datetime.min.time(), timezone.utc).timestamp())
     prefix="genmovie-maker-"+version
     DIST.mkdir(exist_ok=True)
     with tempfile.TemporaryDirectory(dir=DIST) as temp:

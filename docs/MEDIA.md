@@ -1,5 +1,13 @@
 # Médias, rendu et mesures par version
 
+## 1.2.0 · compatibilité des projets et des rendus
+
+La 1.2.0 conserve le schéma 7. Un projet de la 0.12.0 peut être rouvert
+sans conversion. La [campagne de la 1.2.0](VALIDATION.md) compare les
+images et le son des neuf films à leurs références de la version précédente.
+Les [essais de mise à niveau](RECETTE-NATIVE.md#simuler-les-mises-à-niveau-debian)
+vérifient aussi des projets enregistrés depuis les anciens paquets.
+
 ## 0.12.0 · lire et livrer la même plage
 
 L’éditeur affiche la dernière image incluse. Le moteur utilise deux
@@ -16,7 +24,7 @@ par tour, même après de nombreuses répétitions. Une plage silencieuse
 utilise l’horloge vidéo. Quand le mixage requiert une sortie, la lecture
 attend la première image publiée avant de démarrer la préparation ALSA.
 Le [contrôle de la plage de travail](PLAGE.md) détaille les gestes et le
-[registre](VALIDATION.md) décrit les mesures, y compris les limites de
+[registre de la 0.12.0](VALIDATION-0.12.md) décrit les mesures, y compris les limites de
 la simulation audio.
 
 ## 0.11.1 · recherche interactive et retour à l’original
@@ -279,7 +287,10 @@ sélection et les courbes ne sont jamais incorporés à l’export.
 
 ## Reproduire les essais du 29 décembre 2026
 
-Depuis le workspace `app/`, avec les dépendances Cargo disponibles hors ligne, Rust 1.99.0, FFmpeg et ffprobe 8.0.1. Les entrées sont produites dans des répertoires temporaires neufs. Les tests longs s’exécutent successivement. Aucune image brute de longue durée n’est stockée.
+Depuis la racine du dépôt, avec les dépendances Cargo disponibles hors ligne,
+Rust 1.99.0, FFmpeg et ffprobe 8.0.1. Les entrées sont produites dans des
+répertoires temporaires neufs. Les tests longs s’exécutent successivement.
+Aucune image brute de longue durée n’est stockée.
 
 ```sh
 cargo test --locked --offline -p gm-media -p gm-composite --lib

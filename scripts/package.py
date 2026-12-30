@@ -8,14 +8,12 @@ import shutil
 import subprocess
 import sys
 import tempfile
-import tomllib
 
 sys.dont_write_bytecode = True
 from notices import notices, ROOT
-from sources import archive, checksum
-import xml.etree.ElementTree as ET
+from sources import archive, checksum, documentation
+from release_info import APP_ID, check_guides, release_info
 
-APP_ID = "io.github.ogen_technologies.genmoviemaker"
 DIST = ROOT / "dist"
 
 
@@ -35,18 +33,19 @@ def publish(source):
 def package(proof=None):
     if subprocess.check_output(["dpkg", "--print-architecture"], text=True).strip() != "amd64":
         raise SystemExit("Ce paquet cible Ubuntu amd64.")
-    metadata = ROOT / "packaging" / (APP_ID + ".metainfo.xml")
-    release = ET.parse(metadata).find("./releases/release")
-    if proof is None and (release.get("type") == "stable" or release.get("version") == "1.0.0"):
+    release = release_info()
+    version = release.version
+    check_guides(version)
+    if proof is None and release.stable:
         raise SystemExit("Une version stable requiert les mesures logicielles avec --proof.")
-    day = datetime.fromisoformat(release.attrib["date"]).replace(tzinfo=timezone.utc)
+    day = datetime.combine(release.day, datetime.min.time(), timezone.utc)
     os.environ.setdefault("SOURCE_DATE_EPOCH", str(int(day.timestamp())))
     binaries = ROOT / os.environ.get('CARGO_TARGET_DIR', 'target') / 'release'
     packaging = ROOT / "packaging"
     DIST.mkdir(exist_ok=True)
     with tempfile.TemporaryDirectory(dir=DIST) as path:
         work = Path(path)
-        prefix = "genmovie-maker-" + release.attrib["version"]
+        prefix = "genmovie-maker-" + version
         src = work / (prefix + "-source.tar.gz")
         archive(src, prefix, int(day.timestamp()))
         before = checksum(src)
@@ -82,9 +81,9 @@ def package(proof=None):
                         share / "metainfo" / (APP_ID + ".metainfo.xml"))
         notices(docs / "licences")
         (docs / "SOURCE.SHA256").write_text(before)
-        shutil.copyfile(ROOT / "COPYING", docs / "COPYING")
-        shutil.copyfile(ROOT / "README.md", docs / "README.md")
-        shutil.copytree(ROOT / "docs", docs / "docs")
+        for name in documentation():
+            (docs / name).parent.mkdir(parents=True, exist_ok=True)
+            shutil.copyfile(ROOT / name, docs / name)
         (docs / "copyright").write_text(
             "GenMovie Maker · Copyright 2026 GenMovie Maker contributors · GPL-3.0-only. See COPYING.\n"
             "Third-party components and notices are listed in docs/DEPENDANCES.md and licences/.\n",
@@ -92,12 +91,6 @@ def package(proof=None):
         control = (packaging / "control").read_text(encoding="utf-8")
         size = sum(f.stat().st_size for f in usr.rglob("*") if f.is_file())
         (stage / "DEBIAN/control").write_text(control.rstrip()+f"\nInstalled-Size: {(size+1023)//1024}\n")
-        version = next(line.split()[1] for line in control.splitlines() if line.startswith("Version:"))
-        cargo = tomllib.loads((ROOT / "Cargo.toml").read_text())["workspace"]["package"]
-        if release.attrib["version"] != version or version != cargo["version"]:
-            raise SystemExit("Versions Cargo, AppStream et Debian incohérentes.")
-        if ET.parse(metadata).findtext("project_license") != cargo["license"] or cargo["license"] != "GPL-3.0-only":
-            raise SystemExit("Licences incohérentes.")
         run("desktop-file-validate", launcher)
         run("appstreamcli", "validate-tree", "--pedantic", "--no-net", stage)
         deb = work / f"genmovie-maker_{version}_amd64.deb"
@@ -106,7 +99,10 @@ def package(proof=None):
         unpacked = work / "check"
         run("dpkg-deb", "--extract", deb, unpacked)
         for name in ("genmovie-maker", "genmovie-render"):
-            run(unpacked / "usr/bin" / name, "--help")
+            binary = unpacked / "usr/bin" / name
+            if subprocess.check_output([binary, "--version"], text=True).strip() != f"{name} {version}":
+                raise SystemExit(f"Version incompatible dans {name}.")
+            run(binary, "--help")
         tool = unpacked / "usr/bin/genmovie-render"
         run(tool, "inspect", "--multitrack", "--frames", "99,100")
         app = unpacked / "usr/bin/genmovie-maker"

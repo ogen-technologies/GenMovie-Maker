@@ -666,6 +666,10 @@
             <source>Aller à la dernière image de la plage</source>
             <translation>Go to last frame of range</translation>
         </message>
+        <message>
+            <source>À propos de GenMovie Maker</source>
+            <translation>About GenMovie Maker</translation>
+        </message>
     </context>
     <context>
         <name>Compositions</name>
@@ -2876,6 +2880,18 @@ Ctrl+F     Search the media bin
 Ctrl+G     Go to frame     ·     F2     Rename project
 Ctrl+I     Import     ·     Ctrl+S     Save
 Ctrl+E     Export     ·     Ctrl+O     Open</translation>
+        </message>
+        <message>
+            <source>Montage vidéo et animation sur votre ordinateur.</source>
+            <translation>Video editing and animation on your computer.</translation>
+        </message>
+        <message>
+            <source>Pour explorer les outils, ouvrez Projet → Démonstrations. Appuyez sur F1 pour afficher les raccourcis.</source>
+            <translation>Explore the tools under Project → Demos. Press F1 for keyboard shortcuts.</translation>
+        </message>
+        <message>
+            <source>Code source sous licence GPL-3.0-only</source>
+            <translation>Source code licensed under GPL-3.0-only</translation>
         </message>
     </context>
     <context>

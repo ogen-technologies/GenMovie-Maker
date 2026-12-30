@@ -1,14 +1,15 @@
 # Recette sur le poste Ubuntu de référence
 
 Cette procédure complète le [registre des essais](VALIDATION.md) et les
-[critères de sortie](STABILISATION.md). Elle s’exécute dans `app/`. Le dossier
+[critères de sortie](STABILISATION.md). Elle s’exécute à la racine du dépôt. Le dossier
 `mesures` désigne la campagne logicielle du candidat, avec `software.json`,
 ses sept relevés et la copie locale exécutable `pilote-qt-test`. Conserver
 la cible Cargo de production de cette campagne. Placer les mesures et les
 captures hors des sources et du paquet.
 
-Pour reprendre la **0.12.0** sur le poste de développement, la copie locale
-des preuves accompagne le paquet dans `dist/`. Vérifier les exécutables
+Pour une nouvelle campagne, suivez les [instructions de préparation](STABILISATION.md#dossier-de-mesures).
+Les fichiers locaux de `dist/` sont exclus de Git. Pour reprendre la **1.2.0**
+sur le poste utilisé pour construire le paquet, vérifier les exécutables
 de `target/release/` et créer une copie de travail neuve avant d’ajouter
 les relevés natifs. Les commandes suivantes préservent les originaux.
 
@@ -16,7 +17,7 @@ les relevés natifs. Les commandes suivantes préservent les originaux.
 (
   set -eu
   unset CARGO_TARGET_DIR
-  dossier=dist/genmovie-maker-0.12.0-validation
+  dossier=dist/genmovie-maker-1.2.0-validation
   (cd dist && sha256sum --quiet -c SHA256SUMS)
   python3 -B scripts/qualify.py --software "$dossier"
   mkdir -m 700 mesures
@@ -147,7 +148,7 @@ retiré si les prises et le témoin n’ont plus à être conservés.
 ### Simuler les mises à niveau Debian
 
 Après construction du paquet candidat, conserver dans `dist/` les paquets
-0.4.0, 0.7.0, 0.8.0, 0.9.0, 0.10.0, 0.11.0 et 0.11.1 avec leurs fichiers `.deb.sha256`.
+0.4.0, 0.7.0, 0.8.0, 0.9.0, 0.10.0, 0.11.0, 0.11.1 et 0.12.0 avec leurs fichiers `.deb.sha256`.
 Le témoin Bibliothèque est lu dans le paquet historique installé en racine
 temporaire. Vous pouvez conserver vos éditions de la démo locale. Exécuter sans
 privilèges administrateur avec un répertoire temporaire disposant d’espace.
@@ -156,15 +157,15 @@ privilèges administrateur avec un répertoire temporaire disposant d’espace.
 python3 -B scripts/check-upgrade.py
 ```
 
-Le script exécute les sept trajets en série. Chacun dispose de sa propre
+Le script exécute les huit trajets en série. Chacun dispose de sa propre
 racine temporaire, de sa base dpkg et de ses copies de projets. Il vérifie
 le contenu installé, la création d’une variante verticale, le retrait,
 la réinstallation et la réouverture des deux projets. L’installation
 système de l’hôte reste intacte.
 
-Pour les versions 0.10.0, 0.11.0 et 0.11.1, le script compare les 30 plans au
+Pour les versions 0.10.0, 0.11.0, 0.11.1 et 0.12.0, le script compare les 30 plans au
 milieu de chaque séquence de 50 images de la Bibliothèque. Seule une copie
-du manifeste est ouverte. Pour les deux versions 0.11, chaque ancienne CLI
+du manifeste est ouverte. Pour les versions 0.11 et 0.12, chaque ancienne CLI
 enregistre le projet d’essai au schéma 7. Le contrôle vérifie
 toutes les données du manifeste puis compare six images RVB rendues par
 les deux versions, juste avant et juste après la mise à niveau.

@@ -1,4 +1,4 @@
-# GenMovie Maker 0.12.0 · 12 mouvements et 23 effets
+# GenMovie Maker 1.2.0 · 12 mouvements et 23 effets
 
 Choisissez un plan, un titre ou une forme dans le montage. Ouvrez **Modèles**
 avec **Ctrl+M**. La recherche porte sur la famille affichée. Les noms
@@ -31,9 +31,10 @@ annule le collage en une seule fois.
 
 ## Examiner les exemples dans le montage
 
-Depuis `app/`, lancez `./run.sh --project dist/Bibliotheque`. Vous pouvez
-aussi copier [le manifeste fourni](Bibliotheque.json) sous le nom
-`project.json` dans un dossier vide et ouvrir ce dossier dans le studio.
+Copiez [le projet fourni](Bibliotheque.json) sous le nom `project.json`
+dans un dossier vide et ouvrez ce dossier dans le studio avec **Ctrl+O**.
+Le paquet Ubuntu fournit aussi cet exemple dans
+`/usr/share/doc/genmovie-maker/docs/Bibliotheque.json`.
 
 Le projet dure une minute et utilise les deux paysages intégrés. Chaque
 exemple occupe 50 images. Les mouvements commencent à 0 s, les réglages
@@ -167,12 +168,12 @@ Les clés, l’ordre des effets, leur intensité et leur activation sont conserv
 
 ## Temps de calcul sur le poste de référence
 
-Pour la 0.12.0, chaque ligne donne la médiane de cinq passages en
+Pour la 1.2.0, chaque ligne donne la médiane de cinq passages en
 millisecondes. Le calcul séquentiel et le calcul par bandes alternent
 à chaque passage. Le compositeur traite l’image 37
 d’un plan de 100 images en 1 920 × 1 080, avec un seul modèle à la fois.
 Les mouvements couvrent ici les 100 images. La source opaque est déjà décodée.
-Le témoin sans traitement coûte 0,930 ms. La mesure inclut la production
+Le témoin sans traitement coûte 1,011 ms. La mesure inclut la production
 du tampon de sortie et exclut le décodage, les titres et la présentation Qt.
 
 À 25 i/s, le budget total est de 40 ms par image. Les coûts changent avec les
@@ -182,38 +183,38 @@ avant l’export. Voir le [registre des essais](VALIDATION.md).
 
 | Entrée | Séquentiel (ms) | Par bandes (ms) |
 |---|---:|---:|
-| Apparition en douceur | 101,10 | 17,69 |
-| Panoramique lent | 128,66 | 18,95 |
-| Zoom avant | 128,53 | 18,81 |
-| Zoom arrière | 128,59 | 18,91 |
-| Rebond de taille | 128,31 | 18,92 |
-| Entrée latérale | 101,27 | 17,25 |
-| Sortie latérale | 101,44 | 17,42 |
-| Chute amortie | 129,38 | 19,05 |
-| Pulsation | 128,68 | 18,82 |
-| Lévitation | 128,81 | 18,78 |
-| Secousse amortie | 128,53 | 18,93 |
-| Travelling diagonal | 128,63 | 18,90 |
-| Exposition | 79,24 | 11,58 |
-| Contraste | 80,76 | 11,79 |
-| Température | 79,17 | 11,60 |
-| Saturation | 88,38 | 12,79 |
-| Vignettage | 81,07 | 11,86 |
-| Ombres | 111,66 | 16,12 |
-| Hautes lumières | 114,99 | 16,49 |
-| Niveau des noirs | 95,15 | 13,73 |
-| Vibrance | 112,54 | 16,12 |
-| Balance vert-magenta | 106,39 | 15,35 |
-| Rotation de teinte | 112,19 | 16,07 |
-| Sarcelle et ambre | 112,16 | 16,13 |
-| Noir et blanc argentique | 113,82 | 16,37 |
-| Sépia | 108,47 | 15,45 |
-| Blanchiment partiel | 119,72 | 17,21 |
-| Grain de pellicule | 111,75 | 15,98 |
-| Poussières | 91,31 | 13,51 |
-| Fuite de lumière | 110,20 | 16,33 |
-| Reflet anamorphique | 89,97 | 13,37 |
-| Bandes cinéma | 95,17 | 13,77 |
-| Lignes de balayage | 88,57 | 12,90 |
-| Trame imprimée | 130,90 | 18,76 |
-| Postérisation | 114,79 | 16,50 |
+| Apparition en douceur | 103,99 | 19,50 |
+| Panoramique lent | 131,15 | 20,31 |
+| Zoom avant | 136,02 | 19,20 |
+| Zoom arrière | 137,92 | 19,23 |
+| Rebond de taille | 136,01 | 22,43 |
+| Entrée latérale | 108,14 | 17,68 |
+| Sortie latérale | 109,00 | 20,60 |
+| Chute amortie | 135,57 | 19,46 |
+| Pulsation | 132,01 | 19,09 |
+| Lévitation | 137,37 | 19,89 |
+| Secousse amortie | 134,56 | 22,52 |
+| Travelling diagonal | 134,98 | 19,45 |
+| Exposition | 80,74 | 11,76 |
+| Contraste | 83,69 | 12,25 |
+| Température | 80,63 | 11,87 |
+| Saturation | 90,59 | 13,20 |
+| Vignettage | 82,54 | 11,92 |
+| Ombres | 112,62 | 19,05 |
+| Hautes lumières | 118,14 | 16,54 |
+| Niveau des noirs | 94,87 | 13,61 |
+| Vibrance | 113,58 | 16,35 |
+| Balance vert-magenta | 109,44 | 15,53 |
+| Rotation de teinte | 118,39 | 16,54 |
+| Sarcelle et ambre | 114,62 | 16,32 |
+| Noir et blanc argentique | 116,18 | 16,41 |
+| Sépia | 111,86 | 15,66 |
+| Blanchiment partiel | 123,27 | 17,45 |
+| Grain de pellicule | 114,66 | 16,53 |
+| Poussières | 93,08 | 13,61 |
+| Fuite de lumière | 111,90 | 19,05 |
+| Reflet anamorphique | 93,38 | 13,97 |
+| Bandes cinéma | 96,99 | 13,71 |
+| Lignes de balayage | 92,27 | 13,33 |
+| Trame imprimée | 132,49 | 18,88 |
+| Postérisation | 116,15 | 16,63 |

@@ -6,11 +6,10 @@ import subprocess
 import sys
 import tarfile
 import tempfile
-import tomllib
-import xml.etree.ElementTree as ET
 
 sys.dont_write_bytecode = True
-from sources import ROOT, checksum, inputs
+from sources import ROOT, checksum, documentation, inputs
+from release_info import release_info, check_guides
 from signature import verify_signature
 
 
@@ -20,25 +19,32 @@ def require(condition, message):
 
 
 def verify(work, test, dist, signer):
-    version = tomllib.loads((ROOT / "Cargo.toml").read_text())["workspace"]["package"]["version"]
+    release = release_info()
+    version = release.version
+    check_guides(version)
     prefix = "genmovie-maker-" + version
     archive = dist / (prefix + "-source.tar.gz")
     deb = dist / f"genmovie-maker_{version}_amd64.deb"
     sums = dist / (prefix + "-SHA256SUMS")
     for path in (deb, archive, sums):
         require(path.is_file() and not path.is_symlink(), f"Fichier manquant ou lien interdit {path.name}")
-    entry = ET.parse(next((ROOT / "packaging").glob("*.metainfo.xml"))).find("releases/release")
-    require(entry.get("version") == version, "Version AppStream incompatible")
     signed = sums.with_name(sums.name + ".asc")
-    if entry.get("type") == "stable" or version == "1.0.0" or signed.exists() or signed.is_symlink() or signer:
+    if release.stable or signed.exists() or signed.is_symlink() or signer:
         require(signer, "Fournir l’empreinte publique du signataire attendu avec --signer.")
         verify_signature(sums, signer)
     source_hash = checksum(archive)
     require(sums.read_text() == checksum(deb) + source_hash, "Empreintes de la livraison incohérentes")
+    require(subprocess.check_output(["dpkg-deb", "-f", deb, "Version"], text=True).strip() == version,
+            "Version interne du paquet incompatible.")
     pkg = work / "package"
     subprocess.run(["dpkg-deb", "--extract", deb, pkg], check=True)
-    proof = pkg / "usr/share/doc/genmovie-maker/SOURCE.SHA256"
+    docs = pkg / "usr/share/doc/genmovie-maker"
     require(not any(p.is_symlink() for p in pkg.rglob("*")), "Lien interdit dans le paquet")
+    for name in documentation():
+        require((docs / name).is_file() and not (docs / name).is_symlink()
+                and (docs / name).read_bytes() == (ROOT / name).read_bytes(),
+                f"Documentation manquante ou différente dans le paquet · {name}")
+    proof = docs / "SOURCE.SHA256"
     require(proof.read_text() == source_hash, "La construction vise une autre archive")
     binaries = ROOT / os.environ.get("CARGO_TARGET_DIR", "target") / "release"
     for name in ("genmovie-maker", "genmovie-render"):

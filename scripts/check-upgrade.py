@@ -17,7 +17,7 @@ ROOT = Path(__file__).resolve().parents[1]
 DIST = ROOT / "dist"
 PACKAGE = "genmovie-maker"
 VERSION = tomllib.loads((ROOT / "Cargo.toml").read_text())["workspace"]["package"]["version"]
-ROUND_TRIP = ("0.11.0", "0.11.1")
+ROUND_TRIP = ("0.11.0", "0.11.1", "0.12.0")
 PREVIOUS = ("0.4.0", "0.7.0", "0.8.0", "0.9.0", "0.10.0", *ROUND_TRIP)
 LIBRARY_PROBES = (55, 94, 260, 775, 1125, 1425)
 

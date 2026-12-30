@@ -9,5 +9,5 @@ fi
 if command -v genmovie-maker >/dev/null 2>&1; then
     exec genmovie-maker "$@"
 fi
-printf '%s\n' 'Exécutable absent. Voir la section Compilation ou Installation dans app/README.md.' >&2
+printf '%s\n' 'GenMovie Maker est introuvable. Pour installer le paquet Ubuntu, consultez README.md. Pour compiler les sources, consultez CONTRIBUTING.md.' >&2
 exit 1

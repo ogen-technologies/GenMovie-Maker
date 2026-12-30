@@ -377,6 +377,14 @@ Item {
         delivery = null
         verification.close()
     }
+    function showAbout() {
+        openPage("info", "GenMovie Maker " + Qt.application.version,
+            qsTr("Montage vidéo et animation sur votre ordinateur.") + "\n\n"
+            + qsTr("Pour explorer les outils, ouvrez Projet → Démonstrations. Appuyez sur F1 pour afficher les raccourcis.") + "\n\n"
+            + qsTr("Code source sous licence GPL-3.0-only") + "\n"
+            + "github.com/ogen-technologies/GenMovie-Maker",
+            qsTr("Fermer"), null)
+    }
     function showHelp() {
         openPage("info", qsTr("Raccourcis clavier"),
             qsTr("Espace     Lire puis revenir au point de départ\nJ, K, L     Reculer, suspendre, avancer\n← et →     Reculer ou avancer d’une image\nCtrl + ← ou →     Raccord précédent ou suivant\n\nX     Marquer le plan     ·     Maj+X     Cadrer la plage\nI, O     Entrée et dernière image incluse\nMaj+I, Maj+O     Rejoindre une borne\nCtrl+Maj+G     Ajuster la plage     ·     Alt+X     Effacer\nMaj+Espace     Lire la plage     ·     Ctrl+Maj+Espace     Boucle\n\nV, B     Sélection ou lame     ·     S     Couper la paire cible\nCtrl + ↑ ou ↓     Changer de piste     ·     F6     Zone suivante\nPage précédente ou suivante     Sélectionner un plan\nA     Aimant     ·     G     Courbe     ·     U     Propriétés animées\nCtrl + clic     Sélection de clés     ·     Maj + clic     Plage de clés\nMaj + glisser     Axe unique     ·     Alt     Sans aimant\nDouble clic dans la courbe     Insérer une clé\nCtrl + molette     Zoom temporel\nAlt + molette     Échelle verticale de la courbe\nMaj+Z     Tout cadrer     ·     F11     Moniteur agrandi\nÉchap     Abandonner le geste en cours\n\nCtrl+Z     Annuler     ·     Ctrl+Maj+Z     Rétablir\nCtrl+M     Animations et effets\nCtrl+P     Rechercher une commande\nCtrl+F     Rechercher dans le chutier\nCtrl+G     Aller à une image     ·     F2     Renommer le projet\nCtrl+I     Importer     ·     Ctrl+S     Enregistrer\nCtrl+E     Exporter     ·     Ctrl+O     Ouvrir"),
