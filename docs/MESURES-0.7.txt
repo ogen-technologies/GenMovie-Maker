@@ -1,0 +1,192 @@
+GenMovie Maker 0.7.0 · Qt Quick hors écran et composition CPU
+Identité du code f0c6cb94ca708e5fe5bec8efa61b30e32261a4a6a328bfb89e36661b54875d42
+Binaire Qt c9845ae08db328b8aa9c1fb1dbf4cd2634b58b6e1df61d726d603b6982b20796
+Binaire CLI 1ed5f715db5dc44487269687abd5c76b903612d0753867d49d4f60ab6bfa415b
+Pilote QtTest b90ddfba8abb2be8b45f81080619d386b2333c44d094b4faf116e942b5bbb87d
+Date de fin UTC 2026-12-30T01:26:39.054574+00:00
+
+Recherche A/B · passage, série, 10 sauts cumulés en µs, retour sur 20 images en µs, processus, délais individuels des sauts en µs
+Cycles · numéro, RSS en Kio, descripteurs, fils
+
+Qt Linguist · 827 messages anglais et arguments vérifiés
+test result: ok. 38 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 3.85s
+test result: ok. 9 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+test result: ok. 52 passed; 0 failed; 1 ignored; 0 measured; 0 filtered out; finished in 0.39s
+test result: ok. 84 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.11s
+test result: ok. 54 passed; 0 failed; 3 ignored; 0 measured; 0 filtered out; finished in 11.35s
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.91s
+test result: ok. 38 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.35s
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+1 A 363400 725209 20 [63846, 36121, 29143, 35557, 28517, 36118, 29152, 35806, 30257, 38865]
+1 B 358709 40163 1 [64188, 36179, 31069, 35111, 28167, 35426, 28677, 34698, 28615, 36530]
+2 B 372136 39650 1 [64088, 36105, 29238, 37335, 31674, 39863, 29264, 37443, 29820, 37287]
+2 A 366565 714209 20 [68966, 35036, 29482, 36450, 29575, 35811, 29833, 35331, 29496, 36560]
+3 A 373085 713086 20 [66114, 37623, 31938, 38509, 30435, 36084, 29925, 38750, 29243, 34446]
+3 B 374470 38249 1 [63339, 35676, 30264, 36068, 29264, 39194, 39175, 35652, 31214, 34603]
+4 B 359136 37972 1 [63179, 35073, 28983, 34794, 30145, 34985, 31535, 35120, 30500, 34803]
+4 A 364693 705637 20 [64846, 37022, 29806, 35997, 29169, 38068, 28924, 34810, 28395, 37636]
+5 A 365478 705695 20 [63816, 35951, 31195, 36441, 30803, 35284, 28296, 35353, 30747, 37573]
+5 B 366410 39655 1 [70147, 34666, 30289, 35607, 28820, 35085, 28897, 36603, 29488, 36789]
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 54 filtered out; finished in 31.37s
+proxy_preroll passe=1 (image, µs)=[(75, 127900), (0, 52397), (149, 85581), (5, 50188), (144, 84637), (10, 52743), (139, 82054), (15, 55721), (134, 90854), (20, 57312), (129, 87567), (25, 67663), (124, 88267), (30, 63448), (119, 85581), (35, 66008), (114, 83247), (40, 68432), (109, 81093), (45, 70915), (104, 77415)]
+proxy passe=1 (image, µs)=[(75, 89393), (0, 47704), (149, 50525), (5, 50801), (144, 55824), (10, 54684), (139, 50897), (15, 50087), (134, 51408), (20, 52330), (129, 51850), (25, 47981), (124, 51794), (30, 50633), (119, 52606), (35, 55137), (114, 51014), (40, 49940), (109, 48741), (45, 54453), (104, 53937)]
+original passe=1 (image, µs)=[(75, 205260), (0, 70700), (149, 155902)]
+proxy passe=2 (image, µs)=[(75, 88479), (1, 50757), (148, 49782), (6, 51681), (143, 54270), (11, 54434), (138, 50701), (16, 50816), (133, 48520), (21, 52156), (128, 51664), (26, 52866), (123, 49963), (31, 50627), (118, 52746), (36, 53286), (113, 53489), (41, 51195), (108, 53885), (46, 52248), (103, 54047)]
+proxy_preroll passe=2 (image, µs)=[(75, 127478), (1, 49256), (148, 87583), (6, 51841), (143, 84686), (11, 53988), (138, 82869), (16, 57430), (133, 82253), (21, 58366), (128, 77828), (26, 59889), (123, 88788), (31, 64189), (118, 83508), (36, 66655), (113, 81859), (41, 68441), (108, 78005), (46, 69925), (103, 75521)]
+original passe=2 (image, µs)=[(75, 202332), (1, 69728), (148, 157433)]
+proxy_preroll passe=3 (image, µs)=[(75, 127269), (2, 48348), (147, 88270), (7, 52526), (142, 84474), (12, 55029), (137, 79472), (17, 56342), (132, 81386), (22, 64748), (127, 76498), (27, 61149), (122, 86379), (32, 64223), (117, 89755), (37, 70533), (112, 80802), (42, 68194), (107, 79728), (47, 73068), (102, 78281)]
+proxy passe=3 (image, µs)=[(75, 91234), (2, 49997), (147, 50079), (7, 51848), (142, 55741), (12, 54958), (137, 52076), (17, 52514), (132, 54662), (22, 52516), (127, 52653), (27, 51994), (122, 52556), (32, 53122), (117, 56000), (37, 49914), (112, 50846), (42, 50621), (107, 55316), (47, 52660), (102, 51756)]
+original passe=3 (image, µs)=[(75, 202605), (2, 78339), (147, 162195)]
+proxy passe=4 (image, µs)=[(75, 89414), (3, 51116), (146, 50215), (8, 51120), (141, 54030), (13, 49127), (136, 50523), (18, 54651), (131, 54626), (23, 54430), (126, 50990), (28, 50619), (121, 48791), (33, 54028), (116, 52182), (38, 54146), (111, 51545), (43, 54791), (106, 58031), (48, 58332), (101, 52070)]
+proxy_preroll passe=4 (image, µs)=[(75, 122796), (3, 54727), (146, 86650), (8, 51437), (141, 83863), (13, 56914), (136, 83983), (18, 58172), (131, 78261), (23, 59685), (126, 74794), (28, 68125), (121, 86606), (33, 65357), (116, 82497), (38, 66814), (111, 81356), (43, 72860), (106, 77619), (48, 72641), (101, 76133)]
+original passe=4 (image, µs)=[(75, 210141), (3, 83877), (146, 162553)]
+proxy_preroll passe=5 (image, µs)=[(75, 123769), (4, 50866), (145, 86902), (9, 52538), (140, 83901), (14, 55409), (135, 86294), (19, 59476), (130, 78529), (24, 59779), (125, 75985), (29, 64933), (120, 85419), (34, 64195), (115, 84565), (39, 66351), (110, 78523), (44, 68605), (105, 77511), (49, 75214), (100, 75161)]
+proxy passe=5 (image, µs)=[(75, 93648), (4, 49786), (145, 47366), (9, 51681), (140, 54112), (14, 49821), (135, 49758), (19, 51229), (130, 53684), (24, 55425), (125, 51168), (29, 52274), (120, 54188), (34, 53197), (115, 51287), (39, 50665), (110, 50678), (44, 52916), (105, 53186), (49, 48874), (100, 51732)]
+original passe=5 (image, µs)=[(75, 208370), (4, 79578), (145, 167320)]
+proxy_preroll premiers_µs=[127900, 127478, 127269, 122796, 123769] refus=0
+proxy_preroll chaud n=100 µs médiane=74977.5 p95=87583 p99=89755 max=90854 >100ms=0
+proxy premiers_µs=[89393, 88479, 91234, 89414, 93648] refus=0
+proxy chaud n=100 µs médiane=51849 p95=55425 p99=58031 max=58332 >100ms=0
+original premiers_µs=[205260, 202332, 202605, 210141, 208370] refus=0
+original chaud n=10 µs médiane=119889.5 p95=167320 p99=167320 max=167320 >100ms=5
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 18.65s
+passe 1 · A [42823, 44145, 41823, 41621, 42114] µs · B [6702, 6288, 6861, 6083, 7161] µs
+passe 2 · A [43690, 42580, 42606, 42027, 41876] µs · B [5832, 6321, 5885, 6021, 5934] µs
+passe 3 · A [42462, 40555, 40933, 41207, 40885] µs · B [6558, 6006, 6034, 6213, 6951] µs
+passe 4 · A [41821, 41781, 42308, 41300, 42784] µs · B [6349, 5811, 6376, 6076, 6397] µs
+passe 5 · A [41245, 41329, 40658, 40831, 41151] µs · B [6076, 6097, 5939, 6012, 5707] µs
+A f32 · médiane 41821 µs · p95 43690 µs
+B table · médiane 6083 µs · p95 6951 µs
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 52 filtered out; finished in 1.45s
+GM_SCRUB_OK
+GM_NESTED_OK
+GM_TRANSFORM_OK
+GM_INPUT_OK QSize(1440, 940) 1
+GM_SCRUB_OK
+GM_NESTED_OK
+GM_TRANSFORM_OK
+GM_INPUT_OK QSize(680, 450) 1
+GM_SCRUB_OK
+GM_NESTED_OK
+GM_TRANSFORM_OK
+GM_INPUT_OK QSize(1100, 700) 1.5
+GM_SCRUB_OK
+GM_NESTED_OK
+GM_TRANSFORM_OK
+GM_INPUT_OK QSize(1366, 768) 1.25
+GM_SCRUB_OK
+GM_NESTED_OK
+GM_TRANSFORM_OK
+GM_INPUT_OK QSize(1540, 980) 1
+GM_GEOMETRY_US 1 5207 6642 6298 5600 5467 6171 6192 6090 5402 5516 5783 5661 6001 5867 6297 6021 5910 5853 5850 6423
+GM_GEOMETRY_US 2 5728 5712 5807 6200 5892 5769 5565 5552 5608 5702 5594 5602 5489 5444 5625 5701 5536 8185 5864 5801
+GM_GEOMETRY_US 3 5494 5404 6380 5393 5863 5854 5740 6314 5832 5433 5825 5334 5565 6255 6093 5977 6289 6043 5856 6142
+GM_GEOMETRY_US 4 6141 5904 5721 5649 5660 5816 5526 5327 5449 5387 5347 5635 6364 5532 5566 5491 5601 5783 5796 5442
+GM_GEOMETRY_US 5 5318 5637 6286 6341 5430 5572 5298 8699 5733 6018 5888 5613 5619 5582 5375 5751 5774 5349 6468 5503
+GM_INPUT_OK QSize(1100, 700) 1
+Geste Qt → frameSwapped, 2 000 plans, ms p50/p95/p99/max 5.728 6.38 8.185 8.699 hors 33 ms 0
+GM_CYCLE 1 217356 16 14
+GM_CYCLE 2 217360 16 14
+GM_CYCLE 3 217368 16 14
+GM_CYCLE 4 216824 16 14
+GM_CYCLE 5 216824 16 14
+GM_CYCLE 6 216824 16 14
+GM_CYCLE 7 217472 16 14
+GM_CYCLE 8 217408 16 14
+GM_CYCLE 9 217852 16 14
+GM_CYCLE 10 218576 16 14
+GM_CYCLE 11 218508 16 14
+GM_CYCLE 12 218508 16 14
+GM_CYCLE 13 225948 16 14
+GM_CYCLE 14 225624 16 14
+GM_CYCLE 15 225624 16 14
+GM_CYCLE 16 225624 16 14
+GM_CYCLE 17 226072 16 14
+GM_CYCLE 18 226072 16 14
+GM_CYCLE 19 226072 16 14
+GM_CYCLE 20 225752 16 14
+GM_CYCLE 21 225752 16 14
+GM_CYCLE 22 225752 16 14
+GM_CYCLE 23 225880 16 14
+GM_CYCLE 24 225880 16 14
+GM_CYCLE 25 225880 16 14
+GM_CYCLE 26 225880 16 14
+GM_CYCLE 27 225880 16 14
+GM_CYCLE 28 226068 16 14
+GM_CYCLE 29 226068 16 14
+GM_CYCLE 30 226068 16 14
+Parité exacte · 200 images · 384000 trames stéréo
+BGRA SHA-256 6b1adda479fcf170def3682341cf44c3797853e7da31af279bd4fee709114aca
+PCM  SHA-256 c56fb9e183042243bb2ea7a24881d25ec561dbc4e016d95ecc602c4fbe8132f9
+sequence · 7 image(s) du moniteur Qt identique(s) au rendu FFV1, hors guides et affichage.
+Parité exacte · 200 images · 384000 trames stéréo
+BGRA SHA-256 221f0eb8d8d71ee74942ed2bb9d281ceb8c7c0389d710a792b94406441e1e335
+PCM  SHA-256 7bd0e0cc9a188a83b53c4093ae3b716e46a9124db270b3b4acc8ec0f977fb50f
+temoin · 7 image(s) du moniteur Qt identique(s) au rendu FFV1, hors guides et affichage.
+Parité exacte · 200 images · 384000 trames stéréo
+BGRA SHA-256 32a21ffe6624e7536f9d9b959f0efed8af8083f1df9e740ed62c15de84e3b251
+PCM  SHA-256 626db8bea999709c8faead0ec9d60025604676fcc44130abe6c1168b90989b3b
+raccord · 7 image(s) du moniteur Qt identique(s) au rendu FFV1, hors guides et affichage.
+Parité exacte · 200 images · 384000 trames stéréo
+BGRA SHA-256 e6dd1f741318b5a336195134f4cba68374f0e09bfe453ee534873cff8a397a26
+PCM  SHA-256 7bd0e0cc9a188a83b53c4093ae3b716e46a9124db270b3b4acc8ec0f977fb50f
+mouvement · 7 image(s) du moniteur Qt identique(s) au rendu FFV1, hors guides et affichage.
+Parité exacte · 200 images · 384000 trames stéréo
+BGRA SHA-256 04d6f7f5659e1ce04c4512c0c4543d21900329abc043c276f498e7f734313dfe
+PCM  SHA-256 c3ab062440c42fe1d5f16c47cf513e92f95d4afa4c36f32f542a012e065e9381
+superposition · 7 image(s) du moniteur Qt identique(s) au rendu FFV1, hors guides et affichage.
+Parité exacte · 200 images · 384000 trames stéréo
+BGRA SHA-256 dbf975276cad0ca5cade203d40c217500228fdedf1fe69b728c96152e7beee11
+PCM  SHA-256 c3ab062440c42fe1d5f16c47cf513e92f95d4afa4c36f32f542a012e065e9381
+portrait · 7 image(s) du moniteur Qt identique(s) au rendu FFV1, hors guides et affichage.
+Cadrage animé 1080 × 1920, son identique, sélection CLI de la source et du carré vérifiée.
+Parité exacte · 71 images · 136320 trames stéréo
+BGRA SHA-256 87e8a5a448ee1fa68f1fc25b33362710ff5316426ddd9aceebcb36a090f65b60
+PCM  SHA-256 7a97ac99939cb4d705b1f7ede70f4d815ac0bbfe45e901fa548eeb6fb91ab86e
+calques · 7 image(s) du moniteur Qt identique(s) au rendu FFV1, hors guides et affichage.
+Index créé dans le studio et relu dans la CLI · SRT vérifié sur la grille à 25 i/s.
+Conversion · dossier intact et 200 plans identiques.
+Qt software · composition CPU · montage 1080p25, titre et source VFR 3840 × 2160 à pas de 40/80 ms
+Glissement en proxy chaud · 100 délais, ms p50/p95/p99/max 76.52 86.872 89.948 97.053
+Relâchement sur l’original, RVB vérifié · 5 délais, ms p50/p95/p99/max 551.202 592.165 592.165 592.165
+Dépassements de 100 ms 0 · signal frameSwapped, hors latence physique de la dalle
+Qt software · composition cpu · horloge video · sources H.264/FLAC · 62.675 s
+1080p25 · images à temps 1500 / 1500 · absentes 0 · avance 0 · retard 0
+Décalage absolu à la borne d’image (ms) {'p50': 19.895833333333332, 'p95': 23.979166666666668, 'p99': 24.541666666666668, 'max': 26.3125}
+SHA-256 c9845ae08db328b8aa9c1fb1dbf4cd2634b58b6e1df61d726d603b6982b20796
+680x450-1 680 450
+1440x940-1 1440 940
+1100x700-1 1100 700
+1366x768-1 1366 768
+1366x768-1.25 1708 960
+1100x700-1.5 1650 1050
+1540x980-1 1540 980
+680x450-1 680 450
+1440x940-1 1440 940
+1100x700-1 1100 700
+1366x768-1 1366 768
+1366x768-1.25 1708 960
+1100x700-1.5 1650 1050
+1540x980-1 1540 980
+680x450-1 680 450
+1440x940-1 1440 940
+1100x700-1 1100 700
+1366x768-1 1366 768
+1366x768-1.25 1708 960
+1100x700-1.5 1650 1050
+1540x980-1 1540 980
+01 14.844 s 1344545 octets f58e9af0c19bd9ac5ff3a623859a7e7e463686fc425090ee4d26bffd33ae92e8
+02 14.593 s 1344545 octets f58e9af0c19bd9ac5ff3a623859a7e7e463686fc425090ee4d26bffd33ae92e8
+03 14.644 s 1344545 octets f58e9af0c19bd9ac5ff3a623859a7e7e463686fc425090ee4d26bffd33ae92e8
+04 14.743 s 1344545 octets f58e9af0c19bd9ac5ff3a623859a7e7e463686fc425090ee4d26bffd33ae92e8
+05 14.893 s 1344545 octets f58e9af0c19bd9ac5ff3a623859a7e7e463686fc425090ee4d26bffd33ae92e8
+06 14.792 s 1344545 octets f58e9af0c19bd9ac5ff3a623859a7e7e463686fc425090ee4d26bffd33ae92e8
+07 14.644 s 1344545 octets f58e9af0c19bd9ac5ff3a623859a7e7e463686fc425090ee4d26bffd33ae92e8
+08 14.643 s 1344545 octets f58e9af0c19bd9ac5ff3a623859a7e7e463686fc425090ee4d26bffd33ae92e8
+09 14.494 s 1344545 octets f58e9af0c19bd9ac5ff3a623859a7e7e463686fc425090ee4d26bffd33ae92e8
+10 14.643 s 1344545 octets f58e9af0c19bd9ac5ff3a623859a7e7e463686fc425090ee4d26bffd33ae92e8
+10 rendus décodés, 1 empreinte(s) SHA-256.
+
+Démo Séquence · GNU time
+Durée 2.93 s · RSS maximal 364372 Kio

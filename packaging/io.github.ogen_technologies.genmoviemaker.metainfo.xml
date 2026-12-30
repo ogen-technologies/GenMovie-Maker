@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.ogen_technologies.genmoviemaker</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-only</project_license>
+  <name>GenMovie Maker</name>
+  <summary>Edit video and animate titles on a shared timeline</summary>
+  <summary xml:lang="fr">Montez vos plans et animez vos titres sur la même ligne de temps</summary>
+  <description>
+    <p>Arrange local video clips and their linked audio. Edit title animation in the monitor or with keyframes and Bézier curves.</p>
+    <p xml:lang="fr">Assemblez des vidéos locales et leurs pistes sonores. Modifiez le mouvement des titres dans le moniteur ou avec les images clés et les courbes de Bézier.</p>
+    <p>Use the built-in eight-second project to explore editing, then export your own work as a video file.</p>
+    <p xml:lang="fr">Explorez le montage avec le projet intégré de huit secondes, puis exportez votre travail dans un fichier vidéo.</p>
+  </description>
+  <url type="homepage">https://github.com/ogen-technologies</url>
+  <launchable type="desktop-id">io.github.ogen_technologies.genmoviemaker.desktop</launchable>
+  <developer id="io.github.ogen_technologies"><name>OGEN</name></developer>
+  <provides><binary>genmovie-maker</binary><binary>genmovie-render</binary></provides>
+  <content_rating type="oars-1.1"/>
+  <releases>
+    <release version="0.12.0" date="2026-12-30" type="development">
+      <description>
+        <p>Mark a clip, fine-tune its in and out points, play the range once or on a loop and export the same frames.</p>
+        <p xml:lang="fr">Marquez un plan, ajustez ses bornes à l’image près, lisez la plage une fois ou en boucle et exportez les mêmes images.</p>
+      </description>
+    </release>
+    <release version="0.11.1" date="2026-12-30" type="development">
+      <description>
+        <p>Display the latest preview as soon as it is ready. Speed up seeking in verified proxies and returning to high-resolution H.264 footage.</p>
+        <p xml:lang="fr">Affichez l’aperçu dès qu’il est prêt. Retrouvez plus vite la position choisie dans les proxies vérifiés et les originaux H.264 haute définition.</p>
+      </description>
+    </release>
+    <release version="0.11.0" date="2026-12-30" type="development">
+      <description>
+        <p>Review missing media when opening a project. Check free disk space before exporting and keep editing while the export runs.</p>
+        <p xml:lang="fr">Vérifiez les médias manquants à l’ouverture du projet et l’espace disque avant de lancer un export en arrière-plan.</p>
+      </description>
+    </release>
+    <release version="0.10.0" date="2026-12-30" type="development">
+      <description>
+        <p>Apply twelve editable motion presets to titles and clips. Combine eighteen new color, film and lighting effects in the inspector.</p>
+        <p xml:lang="fr">Animez les titres et les plans avec douze modèles à clés modifiables. Combinez dix-huit nouveaux effets de couleur, de pellicule et de lumière dans l’inspecteur.</p>
+      </description>
+    </release>
+    <release version="0.9.0" date="2026-12-30" type="development">
+      <description>
+        <p>Organize source media before editing. Listen to a selection, compare it with the program and reorder effects on each clip. Review completed exports and recover saved edits.</p>
+        <p xml:lang="fr">Organisez les médias avant le montage. Écoutez une sélection, comparez-la au programme et réordonnez les effets de chaque plan. Consultez les rendus terminés et récupérez les modifications enregistrées.</p>
+      </description>
+    </release>
+    <release version="0.8.0" date="2026-12-30" type="development">
+      <description>
+        <p>Use the integrated title bar to switch workspaces and manage the window. Search the media bin, pause on a frame and open nested edits from the inspector.</p>
+        <p xml:lang="fr">Changez de disposition et gérez la fenêtre depuis la barre de titre intégrée. Recherchez un média, suspendez la lecture sur une image et ouvrez un montage imbriqué depuis l’inspecteur.</p>
+      </description>
+    </release>
+    <release version="0.7.0" date="2026-12-30" type="development">
+      <description>
+        <p>Nest video and audio tracks, transform linked layers, scrub through proxies and verify the originals before export.</p>
+        <p xml:lang="fr">Imbriquez les pistes vidéo et audio, transformez les calques liés, parcourez les plans avec les proxies et vérifiez les originaux avant l’export.</p>
+      </description>
+    </release>
+    <release version="0.4.0" date="2026-12-30" type="development">
+      <description>
+        <p>Reframe one edit for portrait and square delivery. Each linked version has its own animated crop.</p>
+        <p xml:lang="fr">Déclinez un montage en formats vertical et carré. Chaque variante liée possède son propre recadrage animé.</p>
+      </description>
+    </release>
+    <release version="0.3.0" date="2026-12-30" type="development">
+      <description>
+        <p>Layer video, mix linked audio, and edit transitions on separate tracks. Explore the Superposition project.</p>
+        <p xml:lang="fr">Superposez des vidéos, mixez leur son et créez des transitions sur plusieurs pistes. Découvrez le projet Superposition.</p>
+      </description>
+    </release>
+    <release version="0.2.0" date="2026-12-29" type="development">
+      <description>
+        <p>Animate titles and shots with seven independent curves and try the built-in motion study.</p>
+        <p xml:lang="fr">Animez titres et plans avec sept courbes indépendantes. Explorez la démo Mouvement.</p>
+      </description>
+    </release>
+    <release version="0.1.0" date="2026-12-29" type="development">
+      <description><p>First local build of the editor and rendering tools.</p></description>
+    </release>
+  </releases>
+</component>

@@ -1,0 +1,18 @@
+[package]
+name = "gm-media"
+version.workspace = true
+license.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+
+[features]
+preview-timings = []
+
+[dependencies]
+gm-core.workspace = true
+gm-composite.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+sha2.workspace = true
+libc.workspace = true

@@ -1,0 +1,10 @@
+Package: genmovie-maker
+Version: 0.12.0
+Architecture: amd64
+Maintainer: GenMovie Maker
+Section: video
+Priority: optional
+Depends: libc6 (>= 2.39), libstdc++6, libgcc-s1, libasound2t64, libqt6core6t64 (>= 6.10.2), libqt6gui6 (>= 6.10.2), libqt6qml6 (>= 6.10.2), libqt6quick6 (>= 6.10.2), libqt6waylandclient6, qt6-svg-plugins, qml6-module-qtcore, qml6-module-qtqml, qml6-module-qtqml-models, qml6-module-qtqml-workerscript, qml6-module-qtquick, qml6-module-qtquick-window, qml6-module-qtquick-controls, qml6-module-qtquick-layouts, qml6-module-qtquick-templates, qml6-module-qtquick-dialogs, ffmpeg (>= 7:8.0)
+Description: Studio local de montage vidéo et d’animation
+ Éditeur Qt Quick, moteur Rust, projet de démonstration autonome
+ et outil de rendu sans fenêtre. Interface en français et anglais.

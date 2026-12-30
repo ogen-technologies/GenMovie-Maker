@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "project": "Horizon",
+  "format": {
+    "width": 1920,
+    "height": 1080,
+    "fps": [
+      25,
+      1
+    ],
+    "audioHz": 48000,
+    "frames": 200,
+    "space": "Rec.709 SDR"
+  },
+  "sources": [
+    {
+      "id": "s1",
+      "path": "plan-a.mkv",
+      "frames": 125
+    },
+    {
+      "id": "s2",
+      "path": "plan-b.mkv",
+      "frames": 125
+    }
+  ],
+  "clips": [
+    {
+      "id": "v1",
+      "source": "s1",
+      "start": 0,
+      "end": 100,
+      "sourceIn": 0,
+      "linkedAudio": "a1"
+    },
+    {
+      "id": "v2",
+      "source": "s2",
+      "start": 100,
+      "end": 200,
+      "sourceIn": 10,
+      "linkedAudio": "a2"
+    }
+  ],
+  "title": {
+    "id": "t1",
+    "text": "HORIZON",
+    "start": 0,
+    "end": 200,
+    "property": "y",
+    "units": "px",
+    "keys": [
+      {
+        "at": 25,
+        "value": 810,
+        "mode": "smooth"
+      },
+      {
+        "at": 75,
+        "value": 324,
+        "mode": "hold"
+      }
+    ]
+  },
+  "expected": {
+    "at50": 567,
+    "joinFrame": 100,
+    "joinSample": 192000,
+    "totalSamples": 384000
+  }
+}

@@ -1,0 +1,17 @@
+[Desktop Entry]
+Type=Application
+Version=1.5
+Name=GenMovie Maker
+GenericName=Video editor
+GenericName[fr]=Éditeur vidéo
+Comment=Edit video and animate titles in one timeline
+Comment[fr]=Montez vos plans et animez vos titres sur la même ligne de temps
+Exec=genmovie-maker
+TryExec=genmovie-maker
+Icon=io.github.ogen_technologies.genmoviemaker
+StartupWMClass=io.github.ogen_technologies.genmoviemaker
+Categories=AudioVideo;Video;AudioVideoEditing;Qt;
+Keywords=Video;Editing;Animation;Titles;
+Keywords[fr]=Vidéo;Montage;Animation;Titres;Courbes;
+Terminal=false
+StartupNotify=true

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <title>GenMovie Maker</title>
+  <defs>
+    <linearGradient id="frame" x1="0" y1="0" x2="0.8" y2="1">
+      <stop stop-color="#253b52"/>
+      <stop offset="1" stop-color="#101c31"/>
+    </linearGradient>
+    <linearGradient id="film" x1="0.3" y1="0" x2="0.6" y2="1">
+      <stop stop-color="#84ffe0"/>
+      <stop offset="0.52" stop-color="#53dfd4"/>
+      <stop offset="1" stop-color="#35b5ed"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="124" height="124" rx="31" fill="url(#frame)"/>
+  <path fill="url(#film)" d="M22 96V32C22 19 30 14 42 20L94 48H59L40 38V90L75 71H54L63 55H103C115 55 117 65 106 71L42 106C30 113 22 109 22 96Z"/>
+</svg>

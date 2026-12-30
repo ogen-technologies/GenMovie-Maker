@@ -1,0 +1,26 @@
+[package]
+name = "genmovie-maker"
+version.workspace = true
+license.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+
+[dependencies]
+gm-core.workspace = true
+gm-composite.workspace = true
+gm-media.workspace = true
+gm-store.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+cxx.workspace = true
+cxx-qt.workspace = true
+cxx-qt-lib.workspace = true
+libc.workspace = true
+rtrb = "=0.3.5"
+
+[build-dependencies]
+cxx-qt-build.workspace = true
+
+[features]
+native-validation = ["gm-media/preview-timings"]

@@ -1,0 +1,1801 @@
+GenMovie Maker 0.12.0 · mesures logicielles hors écran
+{
+  "version": "0.12.0",
+  "code": "2abf461f62f740e7758990b02365bdf86f5e8d1c32799f2af5d0df10e1f9edd9",
+  "binaries": {
+    "genmovie-maker": "5c41ea4bfc9a2b3f6057652c9182da18a4bf028f67bbdf1362a715dd4304e0a5",
+    "genmovie-render": "830fa2df254da9376b7755c6ccc338bb0101aa10c51f02d755a6d36e4160ae77"
+  },
+  "driver": "b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5",
+  "files": {
+    "ntsc.json": "75debb44a3e9dc21fe5e4368a37e4b8e5f5b3a430ee28a27aa4053d26397b235",
+    "geometry.json": "2b454d94d58fcc3cd6296a8424c82df43f8f34303a9c4f6b225240a68a2cd461",
+    "films.json": "ffb85de09474ec4afab87871af6e1bf4d9d51a391fd2cda92a64e4c47ca5d208",
+    "cycles.json": "3a7e1a333343c25d9094d5f356f21d5b5d68417f4dcfe5fa54eee0f4c18ca699",
+    "scrub.csv": "0002a9f82d2b176e2d7de1120d138ab7baa2bdd509e7f3d033d21cc833c9da01",
+    "playback.json": "acea7d08d1dae41990bc7bd546012c3a90bf213b568249bec731ce83fffc0faf",
+    "exports.json": "03c2a7597c6342de62d903123d1394c5917e3d7f8deef10903c592f3606621c1"
+  },
+  "os": "Ubuntu 26.04.1 LTS",
+  "kernel": "7.0.0-48-generic",
+  "arch": "x86_64",
+  "utc": "2026-12-30T10:32:39.889155+00:00"
+}
+
+Synthèse · durées en ms sauf mention contraire
+{
+  "gestes": {
+    "p50": 5.698,
+    "p95": 6.454,
+    "p99": 9.116,
+    "max": 11.427,
+    "violations": 0
+  },
+  "proxy": {
+    "p50": 63.701,
+    "p95": 69.504,
+    "p99": 70.621,
+    "max": 73.0,
+    "violations": 0
+  },
+  "original": {
+    "p50": 220.586,
+    "p95": 292.74,
+    "p99": 292.74,
+    "max": 292.74
+  },
+  "phases": {
+    "attente_file_us": {
+      "p50": 0.021,
+      "p95": 0.094,
+      "p99": 0.114,
+      "max": 0.125
+    },
+    "lecture_image_us": {
+      "p50": 52.283,
+      "p95": 58.098,
+      "p99": 60.036,
+      "max": 61.544
+    },
+    "autre_rendu_us": {
+      "p50": 2.931,
+      "p95": 3.652,
+      "p99": 3.814,
+      "max": 3.859
+    },
+    "attente_interface_us": {
+      "p50": 0.087,
+      "p95": 0.168,
+      "p99": 0.183,
+      "max": 0.193
+    },
+    "publication_us": {
+      "p50": 0.437,
+      "p95": 0.644,
+      "p99": 0.756,
+      "max": 0.762
+    },
+    "file_vers_publication_us": {
+      "p50": 55.986,
+      "p95": 61.447,
+      "p99": 63.091,
+      "max": 64.863
+    }
+  },
+  "lecture": {
+    "p50": 14.291666666666666,
+    "p95": 18.645833333333332,
+    "p99": 19.270833333333332,
+    "max": 24.145833333333332
+  },
+  "duree_processus_s": 62.743,
+  "ponctuelles": 1500,
+  "hors_delai": 0,
+  "ntsc_ms": {
+    "p50": 8.270833333333334,
+    "p95": 16.633333333333333,
+    "p99": 18.7625,
+    "max": 18.8625
+  },
+  "ntsc_us": 1470438,
+  "rss_kio": {
+    "min": 240248,
+    "mediane": 240712.0,
+    "max": 254896
+  },
+  "six": [
+    6,
+    242812,
+    16,
+    14
+  ],
+  "fin": [
+    30,
+    240712,
+    16,
+    14
+  ],
+  "descripteurs": [
+    16
+  ],
+  "fils": [
+    14
+  ],
+  "images": 1521,
+  "pcm": 2920320,
+  "moniteur": 63,
+  "mp4": {
+    "octets": 1344545,
+    "sha256": "f58e9af0c19bd9ac5ff3a623859a7e7e463686fc425090ee4d26bffd33ae92e8",
+    "secondes": {
+      "min": 3.470212,
+      "mediane": 3.5168745,
+      "max": 3.558103
+    },
+    "ips": {
+      "min": 56.2611484982071,
+      "mediane": 56.91203201503198,
+      "max": 57.67509943908082
+    },
+    "rss_mio": {
+      "min": 353.5234375,
+      "mediane": 366.302734375,
+      "max": 390.859375
+    }
+  }
+}
+
+Films sans perte · bornes absolues en images, PCM stéréo à 48 kHz
+{
+  "bibliotheque": {
+    "frames": 200,
+    "samples": 384000,
+    "bgra": "274e330c2117ae53ba9704cd42f1e7c9dd2143e6ed0bea8814e3b174530f2e6a",
+    "pcm": "7bd0e0cc9a188a83b53c4093ae3b716e46a9124db270b3b4acc8ec0f977fb50f",
+    "monitor": {
+      "0": "b5c2e7ccaf1161d978bc9c3514c8a82e6690c7432cdca19ca8dc7bf7a53438fe",
+      "25": "911cd9f882c8edb8ae2ec65ef9ab27c0d6f0dbf918baf8bac5276fdd1d522097",
+      "50": "90a5a49ff627c4ce3868d91174124d8cd502d17301909341ec42510b3d884610",
+      "75": "2bdba5fa3ca974f67a53c5292829cd21246ed6807c31f7389796a4dc6fdc5ad2",
+      "99": "4180a45b985edb2ae03af744e75bdaaef0afdee341d78d70a2a37fb45dbcd171",
+      "100": "3535867c1f2265acab484d076a7b2ee47faf4dbfdc8e975c3eff18ec228ddc3d",
+      "199": "d849f2aec01f8ae3c2fd58caf0fc9789328347e2133e12b333f3dedc99de9439"
+    },
+    "decoded": {
+      "0": "b5c2e7ccaf1161d978bc9c3514c8a82e6690c7432cdca19ca8dc7bf7a53438fe",
+      "25": "911cd9f882c8edb8ae2ec65ef9ab27c0d6f0dbf918baf8bac5276fdd1d522097",
+      "50": "90a5a49ff627c4ce3868d91174124d8cd502d17301909341ec42510b3d884610",
+      "75": "2bdba5fa3ca974f67a53c5292829cd21246ed6807c31f7389796a4dc6fdc5ad2",
+      "99": "4180a45b985edb2ae03af744e75bdaaef0afdee341d78d70a2a37fb45dbcd171",
+      "100": "3535867c1f2265acab484d076a7b2ee47faf4dbfdc8e975c3eff18ec228ddc3d",
+      "199": "d849f2aec01f8ae3c2fd58caf0fc9789328347e2133e12b333f3dedc99de9439"
+    }
+  },
+  "sequence": {
+    "frames": 200,
+    "samples": 384000,
+    "bgra": "6b1adda479fcf170def3682341cf44c3797853e7da31af279bd4fee709114aca",
+    "pcm": "c56fb9e183042243bb2ea7a24881d25ec561dbc4e016d95ecc602c4fbe8132f9",
+    "monitor": {
+      "0": "643536a2d9cd50bec2e1c113d018b68f6b5cd923137b279ccd3d8c6f35f9c10a",
+      "40": "741599e108b02cac3b2af5b6ece5d6d8e26a0a096dd53efae80f949d81d0b155",
+      "79": "109faf2305a6c2c53f1ed199f327d8a00eacc028dc2fec912d74b66dd698179e",
+      "80": "2b370fcdac2c60b88a4c7940d1050fa7234b8776a21728cfaa56734dc346df74",
+      "99": "2c7fd5bd23efede886ef25234691ccd2777d0b8cf5acb63284ffc656a6026c38",
+      "100": "b226db4f18fd8ff95fa61348d256f129b065b4765d5e2ce007fc4a4c92220c11",
+      "199": "35e2ab3285e72704274055f6f3bba6fc0bc30b05274110347040f5f433b64c16"
+    },
+    "decoded": {
+      "0": "643536a2d9cd50bec2e1c113d018b68f6b5cd923137b279ccd3d8c6f35f9c10a",
+      "40": "741599e108b02cac3b2af5b6ece5d6d8e26a0a096dd53efae80f949d81d0b155",
+      "79": "109faf2305a6c2c53f1ed199f327d8a00eacc028dc2fec912d74b66dd698179e",
+      "80": "2b370fcdac2c60b88a4c7940d1050fa7234b8776a21728cfaa56734dc346df74",
+      "99": "2c7fd5bd23efede886ef25234691ccd2777d0b8cf5acb63284ffc656a6026c38",
+      "100": "b226db4f18fd8ff95fa61348d256f129b065b4765d5e2ce007fc4a4c92220c11",
+      "199": "35e2ab3285e72704274055f6f3bba6fc0bc30b05274110347040f5f433b64c16"
+    }
+  },
+  "temoin": {
+    "frames": 200,
+    "samples": 384000,
+    "bgra": "221f0eb8d8d71ee74942ed2bb9d281ceb8c7c0389d710a792b94406441e1e335",
+    "pcm": "7bd0e0cc9a188a83b53c4093ae3b716e46a9124db270b3b4acc8ec0f977fb50f",
+    "monitor": {
+      "0": "d8b611b166dedf30cdeae680653ab0b28f184a74c5d3f82fc5e8a3abdc63b3f1",
+      "25": "334db4c43f36c7ef2f397313ba721b358cf3af8739a24963ad99b185b701a0c6",
+      "50": "6a7988e9a4c79fab7d8a099d67036e4b4123d2263b0bc5f6975add02ec5a76b1",
+      "75": "91543877e68403bc0461e757b06c7e91574c9f778bca1d87398ad0349eccd31c",
+      "99": "42682d9bfc2ca0593de13e9e392801e0e10bbeb3a33071b4acfa25e44b71b618",
+      "100": "811203e392dbfd15c0d13970eff413e65b7651e98f447bdb9bd995dcd39ea3dd",
+      "199": "e99823b7c5fbfc9cbe67f4a1d638ceea8156bd0509216d491b6c1bb393889f33"
+    },
+    "decoded": {
+      "0": "d8b611b166dedf30cdeae680653ab0b28f184a74c5d3f82fc5e8a3abdc63b3f1",
+      "25": "334db4c43f36c7ef2f397313ba721b358cf3af8739a24963ad99b185b701a0c6",
+      "50": "6a7988e9a4c79fab7d8a099d67036e4b4123d2263b0bc5f6975add02ec5a76b1",
+      "75": "91543877e68403bc0461e757b06c7e91574c9f778bca1d87398ad0349eccd31c",
+      "99": "42682d9bfc2ca0593de13e9e392801e0e10bbeb3a33071b4acfa25e44b71b618",
+      "100": "811203e392dbfd15c0d13970eff413e65b7651e98f447bdb9bd995dcd39ea3dd",
+      "199": "e99823b7c5fbfc9cbe67f4a1d638ceea8156bd0509216d491b6c1bb393889f33"
+    }
+  },
+  "raccord": {
+    "frames": 200,
+    "samples": 384000,
+    "bgra": "32a21ffe6624e7536f9d9b959f0efed8af8083f1df9e740ed62c15de84e3b251",
+    "pcm": "626db8bea999709c8faead0ec9d60025604676fcc44130abe6c1168b90989b3b",
+    "monitor": {
+      "0": "18435029b94de4bb20b8aac2943132df96f47215f2f512e3803c9d3a1234efd2",
+      "25": "34477f499139f85d76a805ef82597255bd1d9ed4439c7856609922689d9d4823",
+      "50": "927b7bf656cfc48a965879d59628288f5ea05259ff22564540bdb3c5909b61fc",
+      "75": "6e6eda9c2624f64ff7deb6e2c0ed5d4ba05f67f6fd3271175336050c2c80d545",
+      "99": "db306d75dee4740662ac8c566cf7ba569380b623c627f9cf64106fb57539ac9f",
+      "100": "d6d5a8f4eaceaf6922e0ab6f6bc50d6efe6a7a9945878d399d3ce1a6b709bf73",
+      "199": "d6d5a8f4eaceaf6922e0ab6f6bc50d6efe6a7a9945878d399d3ce1a6b709bf73"
+    },
+    "decoded": {
+      "0": "18435029b94de4bb20b8aac2943132df96f47215f2f512e3803c9d3a1234efd2",
+      "25": "34477f499139f85d76a805ef82597255bd1d9ed4439c7856609922689d9d4823",
+      "50": "927b7bf656cfc48a965879d59628288f5ea05259ff22564540bdb3c5909b61fc",
+      "75": "6e6eda9c2624f64ff7deb6e2c0ed5d4ba05f67f6fd3271175336050c2c80d545",
+      "99": "db306d75dee4740662ac8c566cf7ba569380b623c627f9cf64106fb57539ac9f",
+      "100": "d6d5a8f4eaceaf6922e0ab6f6bc50d6efe6a7a9945878d399d3ce1a6b709bf73",
+      "199": "d6d5a8f4eaceaf6922e0ab6f6bc50d6efe6a7a9945878d399d3ce1a6b709bf73"
+    }
+  },
+  "mouvement": {
+    "frames": 200,
+    "samples": 384000,
+    "bgra": "e6dd1f741318b5a336195134f4cba68374f0e09bfe453ee534873cff8a397a26",
+    "pcm": "7bd0e0cc9a188a83b53c4093ae3b716e46a9124db270b3b4acc8ec0f977fb50f",
+    "monitor": {
+      "0": "4cf3b7a0261c20403127e526850b64465639f6ab3e44b685adf75a7e00f65ed0",
+      "25": "0b5839db6fec62e701e2d84f66422a0ab3c9b83c768fb3f06960bc7095d9c7c8",
+      "50": "85e23f85d773b182585c68b85033826acb92df13b2cfc7f9de40ade0c7dd12bd",
+      "75": "b7ae428ca09b7790c3f12467790aab98b899013f8550320e8a0a6180b7d14ada",
+      "99": "9db69af4d12bb6890c0e24a1442703f5d5e32f16e49413ac735657546b94cdab",
+      "100": "cd84d1d983a0040ea91bacce1268ef488ff1f8efe7f49d1687c0daea98b4bf9f",
+      "199": "18e71c8d6486f5af536f26d792fa83c9ae9406cbd70f8420470b42da6263b18d"
+    },
+    "decoded": {
+      "0": "4cf3b7a0261c20403127e526850b64465639f6ab3e44b685adf75a7e00f65ed0",
+      "25": "0b5839db6fec62e701e2d84f66422a0ab3c9b83c768fb3f06960bc7095d9c7c8",
+      "50": "85e23f85d773b182585c68b85033826acb92df13b2cfc7f9de40ade0c7dd12bd",
+      "75": "b7ae428ca09b7790c3f12467790aab98b899013f8550320e8a0a6180b7d14ada",
+      "99": "9db69af4d12bb6890c0e24a1442703f5d5e32f16e49413ac735657546b94cdab",
+      "100": "cd84d1d983a0040ea91bacce1268ef488ff1f8efe7f49d1687c0daea98b4bf9f",
+      "199": "18e71c8d6486f5af536f26d792fa83c9ae9406cbd70f8420470b42da6263b18d"
+    },
+    "slice_pcm": "cd366835b62fc4acc58dc5fc7e50c52261e41b3d16246b1ff14c95f95026cc04",
+    "slice_frames": "f69b6febc41e0aa3bd95062d9eac6aadb40222a568fe7eb3e8ab924b5003f9ad"
+  },
+  "extrait": {
+    "frames": 50,
+    "samples": 96000,
+    "bgra": "7d4c85a4b1e5fc635db70051d78a3231d000336b93d56fce7727f42e0d59dbc4",
+    "pcm": "cd366835b62fc4acc58dc5fc7e50c52261e41b3d16246b1ff14c95f95026cc04",
+    "monitor": {
+      "75": "b7ae428ca09b7790c3f12467790aab98b899013f8550320e8a0a6180b7d14ada",
+      "76": "d5be282711c20af099409dd0ce8e96598be382d1df76d0469309cf59b93875cd",
+      "96": "2a6a427ca74408b8dc043fcd27a04a72e92260905ddc28f1273bd22041064095",
+      "99": "9db69af4d12bb6890c0e24a1442703f5d5e32f16e49413ac735657546b94cdab",
+      "100": "cd84d1d983a0040ea91bacce1268ef488ff1f8efe7f49d1687c0daea98b4bf9f",
+      "101": "e065299b969746cb248b74abc941d8479603f168de8127d3f37b0e041977ce35",
+      "124": "9b12e95b1d2b192b040b3d4e3300935c9335408b060e35dc099302bc7a959bbe"
+    },
+    "decoded": {
+      "75": "b7ae428ca09b7790c3f12467790aab98b899013f8550320e8a0a6180b7d14ada",
+      "76": "d5be282711c20af099409dd0ce8e96598be382d1df76d0469309cf59b93875cd",
+      "96": "2a6a427ca74408b8dc043fcd27a04a72e92260905ddc28f1273bd22041064095",
+      "99": "9db69af4d12bb6890c0e24a1442703f5d5e32f16e49413ac735657546b94cdab",
+      "100": "cd84d1d983a0040ea91bacce1268ef488ff1f8efe7f49d1687c0daea98b4bf9f",
+      "101": "e065299b969746cb248b74abc941d8479603f168de8127d3f37b0e041977ce35",
+      "124": "9b12e95b1d2b192b040b3d4e3300935c9335408b060e35dc099302bc7a959bbe"
+    },
+    "start": 75,
+    "end": 125,
+    "all_frames": "f69b6febc41e0aa3bd95062d9eac6aadb40222a568fe7eb3e8ab924b5003f9ad"
+  },
+  "superposition": {
+    "frames": 200,
+    "samples": 384000,
+    "bgra": "04d6f7f5659e1ce04c4512c0c4543d21900329abc043c276f498e7f734313dfe",
+    "pcm": "c3ab062440c42fe1d5f16c47cf513e92f95d4afa4c36f32f542a012e065e9381",
+    "monitor": {
+      "0": "d8b611b166dedf30cdeae680653ab0b28f184a74c5d3f82fc5e8a3abdc63b3f1",
+      "25": "334db4c43f36c7ef2f397313ba721b358cf3af8739a24963ad99b185b701a0c6",
+      "50": "aecfea67e05dbc54ab5984043733e7391edb3d145e87b1fbf22c7b4fac9b4de2",
+      "75": "f44e6c3347213fc330cf7a4ab194a40b6dbdb969e7a35ef8dd159c8ad8e0c81c",
+      "99": "fb202ced834be64cc6253282057b0b1f73b014420fa50067e7e5b9dfee3088e7",
+      "100": "50ba1af24d8ad478e3a577dc4ecd31cbc5f431504394812f4db6bac937463920",
+      "199": "e99823b7c5fbfc9cbe67f4a1d638ceea8156bd0509216d491b6c1bb393889f33"
+    },
+    "decoded": {
+      "0": "d8b611b166dedf30cdeae680653ab0b28f184a74c5d3f82fc5e8a3abdc63b3f1",
+      "25": "334db4c43f36c7ef2f397313ba721b358cf3af8739a24963ad99b185b701a0c6",
+      "50": "aecfea67e05dbc54ab5984043733e7391edb3d145e87b1fbf22c7b4fac9b4de2",
+      "75": "f44e6c3347213fc330cf7a4ab194a40b6dbdb969e7a35ef8dd159c8ad8e0c81c",
+      "99": "fb202ced834be64cc6253282057b0b1f73b014420fa50067e7e5b9dfee3088e7",
+      "100": "50ba1af24d8ad478e3a577dc4ecd31cbc5f431504394812f4db6bac937463920",
+      "199": "e99823b7c5fbfc9cbe67f4a1d638ceea8156bd0509216d491b6c1bb393889f33"
+    }
+  },
+  "portrait": {
+    "frames": 200,
+    "samples": 384000,
+    "bgra": "dbf975276cad0ca5cade203d40c217500228fdedf1fe69b728c96152e7beee11",
+    "pcm": "c3ab062440c42fe1d5f16c47cf513e92f95d4afa4c36f32f542a012e065e9381",
+    "monitor": {
+      "0": "359a2f6efd77896a7e43085418ac2e9e763cbe5e561fead8f4d18be02c440ff3",
+      "25": "359a2f6efd77896a7e43085418ac2e9e763cbe5e561fead8f4d18be02c440ff3",
+      "50": "a54a1dbc040e02685205c0df02da743ae8710073e62227f791a7080abad91385",
+      "75": "f7e0120ed2c70d66dac887bb93c4d19403b46ebca48bfe4d686e29d2e201a2a8",
+      "99": "27b9c68176b77c902b27ef543f84b7928b8699c4a51271cb0ac2e8a10e254e31",
+      "100": "5ba58ea01d48613d26c6e2ef2a494d0b558e7ba53a0aa30e9f1fce81d1cfdb1b",
+      "199": "52d3ad37f8186761b969600073d82fd47f56e2eef24cbdce281c1b9ede29f1e3"
+    },
+    "decoded": {
+      "0": "359a2f6efd77896a7e43085418ac2e9e763cbe5e561fead8f4d18be02c440ff3",
+      "25": "359a2f6efd77896a7e43085418ac2e9e763cbe5e561fead8f4d18be02c440ff3",
+      "50": "a54a1dbc040e02685205c0df02da743ae8710073e62227f791a7080abad91385",
+      "75": "f7e0120ed2c70d66dac887bb93c4d19403b46ebca48bfe4d686e29d2e201a2a8",
+      "99": "27b9c68176b77c902b27ef543f84b7928b8699c4a51271cb0ac2e8a10e254e31",
+      "100": "5ba58ea01d48613d26c6e2ef2a494d0b558e7ba53a0aa30e9f1fce81d1cfdb1b",
+      "199": "52d3ad37f8186761b969600073d82fd47f56e2eef24cbdce281c1b9ede29f1e3"
+    }
+  },
+  "calques": {
+    "frames": 71,
+    "samples": 136320,
+    "bgra": "87e8a5a448ee1fa68f1fc25b33362710ff5316426ddd9aceebcb36a090f65b60",
+    "pcm": "7a97ac99939cb4d705b1f7ede70f4d815ac0bbfe45e901fa548eeb6fb91ab86e",
+    "monitor": {
+      "5": "ec9e6c1a890039efa5aaa953d3a306fe9ecdac17c4157953f933155d92d013f3",
+      "40": "af01df8863073e00b07ae6a91bb73f81d1c8d686bd89579be443eba7a354e15a",
+      "59": "1df6ee40d609df4bc91b662452a41d90d37c3687b69b637ad662be4b86403447",
+      "60": "97f49eaa23a0cc51d7f64ba1bf64188e287dcf4a196c460359238be1b5c54bd4",
+      "64": "e64bd608424ecf2166d579b28dfbc78de0afddc0424cb04e7b7244a14b9fb338",
+      "65": "765446083b5bbae04364493e0c423b74e22deda579fea095b2dd403733cdb8ee",
+      "70": "d3895424032d01e59ef5c2d7b2239f02b090f8801728eef24e15e635a533f6a2"
+    },
+    "decoded": {
+      "5": "ec9e6c1a890039efa5aaa953d3a306fe9ecdac17c4157953f933155d92d013f3",
+      "40": "af01df8863073e00b07ae6a91bb73f81d1c8d686bd89579be443eba7a354e15a",
+      "59": "1df6ee40d609df4bc91b662452a41d90d37c3687b69b637ad662be4b86403447",
+      "60": "97f49eaa23a0cc51d7f64ba1bf64188e287dcf4a196c460359238be1b5c54bd4",
+      "64": "e64bd608424ecf2166d579b28dfbc78de0afddc0424cb04e7b7244a14b9fb338",
+      "65": "765446083b5bbae04364493e0c423b74e22deda579fea095b2dd403733cdb8ee",
+      "70": "d3895424032d01e59ef5c2d7b2239f02b090f8801728eef24e15e635a533f6a2"
+    }
+  }
+}
+
+NTSC · repères dans les deux pistes
+{
+  "audio_samples": [
+    [
+      0,
+      480000,
+      960000,
+      1440000,
+      1920000,
+      2400000,
+      2880000,
+      3360000,
+      3840000,
+      4320000,
+      4800000,
+      5280000,
+      5760000,
+      6240000,
+      6720000,
+      7200000,
+      7680000,
+      8160000,
+      8640000,
+      9120000,
+      9600000,
+      10080000,
+      10560000,
+      11040000,
+      11520000,
+      12000000,
+      12480000,
+      12960000,
+      13440000,
+      13920000,
+      14400000,
+      14880000,
+      15360000,
+      15840000,
+      16320000,
+      16800000,
+      17280000,
+      17760000,
+      18240000,
+      18720000,
+      19200000,
+      19680000,
+      20160000,
+      20640000,
+      21120000,
+      21600000,
+      22080000,
+      22560000,
+      23040000,
+      23520000,
+      24000000,
+      24480000,
+      24960000,
+      25440000,
+      25920000,
+      26400000,
+      26880000,
+      27360000,
+      27840000,
+      28320000
+    ],
+    [
+      11451,
+      491451,
+      971451,
+      1451451,
+      1931451,
+      2411451,
+      2891451,
+      3371451,
+      3851451,
+      4331451,
+      4811451,
+      5291451,
+      5771451,
+      6251451,
+      6731451,
+      7211451,
+      7691451,
+      8171451,
+      8651451,
+      9131451,
+      9611451,
+      10091451,
+      10571451,
+      11051451,
+      11531451,
+      12011451,
+      12491451,
+      12971451,
+      13451451,
+      13931451,
+      14411451,
+      14891451,
+      15371451,
+      15851451,
+      16331451,
+      16811451,
+      17291451,
+      17771451,
+      18251451,
+      18731451,
+      19211451,
+      19691451,
+      20171451,
+      20651451,
+      21131451,
+      21611451,
+      22091451,
+      22571451,
+      23051451,
+      23531451,
+      24011451,
+      24491451,
+      24971451,
+      25451451,
+      25931451,
+      26411451,
+      26891451,
+      27371451,
+      27851451,
+      28331451
+    ]
+  ],
+  "cuts": 300,
+  "elapsed_us": 1470438,
+  "fps": [
+    30000,
+    1001
+  ],
+  "frames": 17983,
+  "hz": 48000,
+  "max_abs_fifths": 4527,
+  "samples": 28801572,
+  "seconds": 600,
+  "source_bytes": 5330875,
+  "titles": 20,
+  "tracks": 2,
+  "video_frames": [
+    [
+      0,
+      300,
+      599,
+      899,
+      1199,
+      1499,
+      1798,
+      2098,
+      2398,
+      2697,
+      2997,
+      3297,
+      3596,
+      3896,
+      4196,
+      4496,
+      4795,
+      5095,
+      5395,
+      5694,
+      5994,
+      6294,
+      6593,
+      6893,
+      7193,
+      7493,
+      7792,
+      8092,
+      8392,
+      8691,
+      8991,
+      9291,
+      9590,
+      9890,
+      10190,
+      10490,
+      10789,
+      11089,
+      11389,
+      11688,
+      11988,
+      12288,
+      12587,
+      12887,
+      13187,
+      13487,
+      13786,
+      14086,
+      14386,
+      14685,
+      14985,
+      15285,
+      15584,
+      15884,
+      16184,
+      16484,
+      16783,
+      17083,
+      17383,
+      17682
+    ],
+    [
+      7,
+      307,
+      606,
+      906,
+      1206,
+      1506,
+      1805,
+      2105,
+      2405,
+      2704,
+      3004,
+      3304,
+      3603,
+      3903,
+      4203,
+      4503,
+      4802,
+      5102,
+      5402,
+      5701,
+      6001,
+      6301,
+      6600,
+      6900,
+      7200,
+      7500,
+      7799,
+      8099,
+      8399,
+      8698,
+      8998,
+      9298,
+      9597,
+      9897,
+      10197,
+      10497,
+      10796,
+      11096,
+      11396,
+      11695,
+      11995,
+      12295,
+      12594,
+      12894,
+      13194,
+      13494,
+      13793,
+      14093,
+      14393,
+      14692,
+      14992,
+      15292,
+      15591,
+      15891,
+      16191,
+      16491,
+      16790,
+      17090,
+      17390,
+      17689
+    ]
+  ]
+}
+
+Geste Qt vers frameSwapped · millisecondes par geste
+[
+  5.879,
+  5.539,
+  5.373,
+  5.524,
+  5.894,
+  5.444,
+  6.037,
+  5.57,
+  11.427,
+  5.737,
+  5.408,
+  6.07,
+  5.363,
+  6.293,
+  5.935,
+  5.476,
+  5.568,
+  5.426,
+  5.548,
+  5.87,
+  6.066,
+  5.665,
+  6.454,
+  5.623,
+  5.466,
+  6.503,
+  6.185,
+  5.82,
+  5.403,
+  6.1,
+  5.634,
+  5.549,
+  5.164,
+  6.139,
+  5.545,
+  5.361,
+  6.053,
+  6.038,
+  5.719,
+  5.513,
+  5.959,
+  5.42,
+  6.246,
+  6.278,
+  5.915,
+  6.321,
+  5.51,
+  5.976,
+  5.512,
+  5.388,
+  5.324,
+  5.419,
+  5.991,
+  5.32,
+  5.87,
+  5.616,
+  6.08,
+  6.051,
+  5.625,
+  6.002,
+  5.802,
+  5.969,
+  5.679,
+  5.591,
+  9.116,
+  6.032,
+  5.553,
+  5.423,
+  5.551,
+  5.86,
+  6.235,
+  6.215,
+  6.26,
+  5.768,
+  5.437,
+  6.14,
+  5.657,
+  5.763,
+  5.384,
+  5.406,
+  5.54,
+  5.698,
+  6.236,
+  6.025,
+  5.734,
+  5.623,
+  6.125,
+  5.544,
+  5.461,
+  6.493,
+  5.864,
+  5.554,
+  8.587,
+  6.008,
+  5.647,
+  5.56,
+  5.294,
+  5.468,
+  5.983,
+  5.512
+]
+
+Cycles · numéro, RSS en Kio, descripteurs, fils
+[
+  [
+    1,
+    246556,
+    16,
+    14
+  ],
+  [
+    2,
+    254896,
+    16,
+    14
+  ],
+  [
+    3,
+    246808,
+    16,
+    14
+  ],
+  [
+    4,
+    246824,
+    16,
+    14
+  ],
+  [
+    5,
+    246856,
+    16,
+    14
+  ],
+  [
+    6,
+    242812,
+    16,
+    14
+  ],
+  [
+    7,
+    242812,
+    16,
+    14
+  ],
+  [
+    8,
+    242812,
+    16,
+    14
+  ],
+  [
+    9,
+    242812,
+    16,
+    14
+  ],
+  [
+    10,
+    240892,
+    16,
+    14
+  ],
+  [
+    11,
+    240892,
+    16,
+    14
+  ],
+  [
+    12,
+    240892,
+    16,
+    14
+  ],
+  [
+    13,
+    240248,
+    16,
+    14
+  ],
+  [
+    14,
+    240248,
+    16,
+    14
+  ],
+  [
+    15,
+    240248,
+    16,
+    14
+  ],
+  [
+    16,
+    240712,
+    16,
+    14
+  ],
+  [
+    17,
+    240712,
+    16,
+    14
+  ],
+  [
+    18,
+    240712,
+    16,
+    14
+  ],
+  [
+    19,
+    240456,
+    16,
+    14
+  ],
+  [
+    20,
+    240456,
+    16,
+    14
+  ],
+  [
+    21,
+    240456,
+    16,
+    14
+  ],
+  [
+    22,
+    240648,
+    16,
+    14
+  ],
+  [
+    23,
+    240648,
+    16,
+    14
+  ],
+  [
+    24,
+    248748,
+    16,
+    14
+  ],
+  [
+    25,
+    240392,
+    16,
+    14
+  ],
+  [
+    26,
+    240392,
+    16,
+    14
+  ],
+  [
+    27,
+    240392,
+    16,
+    14
+  ],
+  [
+    28,
+    240712,
+    16,
+    14
+  ],
+  [
+    29,
+    240712,
+    16,
+    14
+  ],
+  [
+    30,
+    240712,
+    16,
+    14
+  ]
+]
+
+Lecture · 50 images de chauffe et 1 500 images utiles
+{
+  "backend": "software",
+  "composition": "cpu",
+  "clock": "video",
+  "seconds": 60,
+  "expected": 1500,
+  "displayed": 1500,
+  "missing": 0,
+  "ontime": 1500,
+  "offset_abs_ms": {
+    "p50": 14.291666666666666,
+    "p95": 18.645833333333332,
+    "p99": 19.270833333333332,
+    "max": 24.145833333333332
+  },
+  "early": 0,
+  "late": 0,
+  "binaries": {
+    "genmovie-maker": "5c41ea4bfc9a2b3f6057652c9182da18a4bf028f67bbdf1362a715dd4304e0a5",
+    "genmovie-render": "830fa2df254da9376b7755c6ccc338bb0101aa10c51f02d755a6d36e4160ae77"
+  },
+  "compressed": true,
+  "process_s": 62.743,
+  "started_ns": 845187420977992,
+  "finished_ns": 845250163722321
+}
+
+Exports MP4 · dix passages
+[
+  {
+    "seconds": 3.472158,
+    "bytes": 1344545,
+    "sha256": "f58e9af0c19bd9ac5ff3a623859a7e7e463686fc425090ee4d26bffd33ae92e8",
+    "frames": 200,
+    "duration": [
+      8.0,
+      8.0
+    ],
+    "report": {
+      "audio": {
+        "channels": 2,
+        "codec": "aac",
+        "duration_us": 8000000,
+        "hz": 48000,
+        "pcm_frames": 384000
+      },
+      "bytes": 1344545,
+      "duration_us": 8000000,
+      "elapsed_us": 3469552,
+      "frames": 200,
+      "peak_rss_bytes": 388407296,
+      "render_fps": 57.64432987313636,
+      "video_codec": "h264"
+    }
+  },
+  {
+    "seconds": 3.514738,
+    "bytes": 1344545,
+    "sha256": "f58e9af0c19bd9ac5ff3a623859a7e7e463686fc425090ee4d26bffd33ae92e8",
+    "frames": 200,
+    "duration": [
+      8.0,
+      8.0
+    ],
+    "report": {
+      "audio": {
+        "channels": 2,
+        "codec": "aac",
+        "duration_us": 8000000,
+        "hz": 48000,
+        "pcm_frames": 384000
+      },
+      "bytes": 1344545,
+      "duration_us": 8000000,
+      "elapsed_us": 3512213,
+      "frames": 200,
+      "peak_rss_bytes": 378634240,
+      "render_fps": 56.9441545828798,
+      "video_codec": "h264"
+    }
+  },
+  {
+    "seconds": 3.511542,
+    "bytes": 1344545,
+    "sha256": "f58e9af0c19bd9ac5ff3a623859a7e7e463686fc425090ee4d26bffd33ae92e8",
+    "frames": 200,
+    "duration": [
+      8.0,
+      8.0
+    ],
+    "report": {
+      "audio": {
+        "channels": 2,
+        "codec": "aac",
+        "duration_us": 8000000,
+        "hz": 48000,
+        "pcm_frames": 384000
+      },
+      "bytes": 1344545,
+      "duration_us": 8000000,
+      "elapsed_us": 3508321,
+      "frames": 200,
+      "peak_rss_bytes": 388190208,
+      "render_fps": 57.007326296539,
+      "video_codec": "h264"
+    }
+  },
+  {
+    "seconds": 3.470212,
+    "bytes": 1344545,
+    "sha256": "f58e9af0c19bd9ac5ff3a623859a7e7e463686fc425090ee4d26bffd33ae92e8",
+    "frames": 200,
+    "duration": [
+      8.0,
+      8.0
+    ],
+    "report": {
+      "audio": {
+        "channels": 2,
+        "codec": "aac",
+        "duration_us": 8000000,
+        "hz": 48000,
+        "pcm_frames": 384000
+      },
+      "bytes": 1344545,
+      "duration_us": 8000000,
+      "elapsed_us": 3467701,
+      "frames": 200,
+      "peak_rss_bytes": 380084224,
+      "render_fps": 57.67509943908082,
+      "video_codec": "h264"
+    }
+  },
+  {
+    "seconds": 3.548452,
+    "bytes": 1344545,
+    "sha256": "f58e9af0c19bd9ac5ff3a623859a7e7e463686fc425090ee4d26bffd33ae92e8",
+    "frames": 200,
+    "duration": [
+      8.0,
+      8.0
+    ],
+    "report": {
+      "audio": {
+        "channels": 2,
+        "codec": "aac",
+        "duration_us": 8000000,
+        "hz": 48000,
+        "pcm_frames": 384000
+      },
+      "bytes": 1344545,
+      "duration_us": 8000000,
+      "elapsed_us": 3545993,
+      "frames": 200,
+      "peak_rss_bytes": 388108288,
+      "render_fps": 56.401690584273574,
+      "video_codec": "h264"
+    }
+  },
+  {
+    "seconds": 3.558103,
+    "bytes": 1344545,
+    "sha256": "f58e9af0c19bd9ac5ff3a623859a7e7e463686fc425090ee4d26bffd33ae92e8",
+    "frames": 200,
+    "duration": [
+      8.0,
+      8.0
+    ],
+    "report": {
+      "audio": {
+        "channels": 2,
+        "codec": "aac",
+        "duration_us": 8000000,
+        "hz": 48000,
+        "pcm_frames": 384000
+      },
+      "bytes": 1344545,
+      "duration_us": 8000000,
+      "elapsed_us": 3554851,
+      "frames": 200,
+      "peak_rss_bytes": 378376192,
+      "render_fps": 56.2611484982071,
+      "video_codec": "h264"
+    }
+  },
+  {
+    "seconds": 3.519011,
+    "bytes": 1344545,
+    "sha256": "f58e9af0c19bd9ac5ff3a623859a7e7e463686fc425090ee4d26bffd33ae92e8",
+    "frames": 200,
+    "duration": [
+      8.0,
+      8.0
+    ],
+    "report": {
+      "audio": {
+        "channels": 2,
+        "codec": "aac",
+        "duration_us": 8000000,
+        "hz": 48000,
+        "pcm_frames": 384000
+      },
+      "bytes": 1344545,
+      "duration_us": 8000000,
+      "elapsed_us": 3516180,
+      "frames": 200,
+      "peak_rss_bytes": 409845760,
+      "render_fps": 56.87990944718416,
+      "video_codec": "h264"
+    }
+  },
+  {
+    "seconds": 3.537537,
+    "bytes": 1344545,
+    "sha256": "f58e9af0c19bd9ac5ff3a623859a7e7e463686fc425090ee4d26bffd33ae92e8",
+    "frames": 200,
+    "duration": [
+      8.0,
+      8.0
+    ],
+    "report": {
+      "audio": {
+        "channels": 2,
+        "codec": "aac",
+        "duration_us": 8000000,
+        "hz": 48000,
+        "pcm_frames": 384000
+      },
+      "bytes": 1344545,
+      "duration_us": 8000000,
+      "elapsed_us": 3534456,
+      "frames": 200,
+      "peak_rss_bytes": 370696192,
+      "render_fps": 56.58579424952524,
+      "video_codec": "h264"
+    }
+  },
+  {
+    "seconds": 3.500622,
+    "bytes": 1344545,
+    "sha256": "f58e9af0c19bd9ac5ff3a623859a7e7e463686fc425090ee4d26bffd33ae92e8",
+    "frames": 200,
+    "duration": [
+      8.0,
+      8.0
+    ],
+    "report": {
+      "audio": {
+        "channels": 2,
+        "codec": "aac",
+        "duration_us": 8000000,
+        "hz": 48000,
+        "pcm_frames": 384000
+      },
+      "bytes": 1344545,
+      "duration_us": 8000000,
+      "elapsed_us": 3497989,
+      "frames": 200,
+      "peak_rss_bytes": 375369728,
+      "render_fps": 57.175708671468094,
+      "video_codec": "h264"
+    }
+  },
+  {
+    "seconds": 3.557627,
+    "bytes": 1344545,
+    "sha256": "f58e9af0c19bd9ac5ff3a623859a7e7e463686fc425090ee4d26bffd33ae92e8",
+    "frames": 200,
+    "duration": [
+      8.0,
+      8.0
+    ],
+    "report": {
+      "audio": {
+        "channels": 2,
+        "codec": "aac",
+        "duration_us": 8000000,
+        "hz": 48000,
+        "pcm_frames": 384000
+      },
+      "bytes": 1344545,
+      "duration_us": 8000000,
+      "elapsed_us": 3554842,
+      "frames": 200,
+      "peak_rss_bytes": 395128832,
+      "render_fps": 56.26129093782509,
+      "video_codec": "h264"
+    }
+  }
+]
+
+Recherche UHD · microsecondes
+qualite,passage,saut,image,requete,qt_vers_frameSwapped_us,file_vers_publication_us,attente_file_us,lecture_image_us,autre_rendu_us,attente_interface_us,publication_us,driver_sha256
+proxy,1,1,43,7,70621,63091,12,60036,2592,40,410,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,1,2,194,8,61883,54142,11,50196,3393,76,465,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,1,3,60,9,67458,59632,11,56287,2908,79,347,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,1,4,142,10,66473,58931,86,54913,3253,161,518,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,1,5,77,11,63505,55808,17,51720,3408,154,508,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,1,6,173,12,62938,55371,79,51698,3117,76,400,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,1,7,11,13,65997,58293,47,54190,3577,65,414,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,1,8,204,14,68404,60768,79,56722,3425,85,456,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,1,9,28,15,61153,53530,7,49997,2967,75,483,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,1,10,152,16,66119,58311,91,54619,2994,146,461,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,1,11,45,17,64627,56753,14,53252,2952,74,460,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,1,12,183,18,64076,56071,114,52435,2995,60,467,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,1,13,62,19,62246,54277,81,50237,3405,151,402,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,1,14,131,20,65556,57704,82,54648,2535,74,365,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,1,15,79,21,63307,55742,20,52246,2995,70,410,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,1,16,162,22,63850,56386,11,52319,3472,163,420,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,1,17,13,23,59565,51988,9,48767,2647,168,397,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,1,18,193,24,61412,53725,24,50756,2539,35,370,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,1,19,30,25,63605,55774,7,52347,2808,60,551,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,1,20,141,26,64886,57384,68,52707,3859,135,614,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+original,1,0,141,27,230399,221405,13,214527,5730,107,1027,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,2,1,151,33,63428,55835,74,52273,2892,88,507,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,2,2,81,34,65594,57742,96,53593,3168,122,762,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,2,3,182,35,61003,53324,83,49907,2754,154,425,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,2,4,15,36,62431,54434,29,51047,2840,157,361,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,2,5,130,37,64263,56458,18,53286,2644,111,399,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,2,6,32,38,64782,57255,11,53745,3040,69,390,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,2,7,161,39,66473,58457,19,54374,3481,164,419,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,2,8,49,40,62242,54402,12,50038,3606,101,644,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,2,9,192,41,68014,60141,14,57095,2542,85,405,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,2,10,66,42,63701,56261,10,53111,2626,60,453,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,2,11,140,43,65068,57313,89,53142,3465,96,520,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,2,12,83,44,65825,57379,85,54137,2693,66,397,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,2,13,171,45,62768,54631,19,51016,3093,56,447,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,2,14,17,46,62595,54965,20,51594,2719,174,457,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,2,15,202,47,64668,56824,8,52746,3467,96,506,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,2,16,34,48,62736,55116,17,51663,2914,76,445,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,2,17,150,49,62343,54649,87,51313,2713,70,465,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,2,18,51,50,61331,53747,19,49721,3443,134,430,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,2,19,181,51,59422,51871,9,48581,2864,54,363,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,2,20,68,52,63557,55986,75,52283,3124,141,363,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+original,2,0,68,53,220555,211249,38,204655,5530,162,864,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,3,1,36,59,69598,61447,9,58274,2561,111,492,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,3,2,191,60,65281,57661,9,54183,2931,77,461,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,3,3,53,61,63601,55932,6,52210,3157,119,439,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,3,4,139,62,63246,55559,108,51978,2950,53,469,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,3,5,70,63,65638,57922,20,54032,3364,45,460,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,3,6,170,64,63607,55905,13,51401,3652,82,756,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,3,7,87,65,61672,53831,83,49996,3148,149,455,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,3,8,201,66,63537,56127,19,52887,2672,55,493,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,3,9,21,67,64600,56680,7,52499,3547,80,546,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,3,10,149,68,62441,54933,13,51376,2966,126,451,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,3,11,38,69,62840,54917,91,50588,3500,81,656,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,3,12,180,70,70548,62603,13,58098,3814,102,576,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,3,13,55,71,64338,56651,85,52061,3808,152,544,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,3,14,128,72,64441,56670,83,53388,2610,117,471,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,3,15,72,73,67347,59465,23,55980,2826,103,533,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,3,16,159,74,64689,53144,19,49845,2744,125,411,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,3,17,89,75,62636,54433,19,50881,2904,108,521,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,3,18,190,76,66193,58480,27,55237,2615,152,448,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,3,19,23,77,66100,58169,52,53986,3555,155,421,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,3,20,138,78,62439,54641,10,51330,2765,158,378,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+original,3,0,138,79,220586,211434,24,203486,6803,108,1012,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,4,1,148,85,64897,57226,12,53549,3213,30,421,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,4,2,74,86,61368,53588,11,50362,2693,94,427,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,4,3,179,87,65250,57642,79,54467,2649,32,414,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,4,4,8,88,63465,55710,88,52424,2751,51,396,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,4,5,127,89,63806,56079,80,52851,2741,36,371,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,4,6,25,90,61967,53995,11,50077,3220,32,655,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,4,7,158,91,60634,52640,12,49488,2691,91,357,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,4,8,42,92,63608,55704,67,52081,2944,148,463,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,4,9,189,93,65279,57553,71,54053,3034,47,348,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,4,10,59,94,65174,57499,81,54325,2594,58,441,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,4,11,137,95,64403,56534,89,51932,3769,74,670,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,4,12,76,96,62823,55362,9,51120,3673,63,496,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,4,13,168,97,69000,61217,11,57946,2673,94,493,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,4,14,10,98,65050,57385,88,53695,3137,87,378,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,4,15,199,99,63877,55645,10,51994,3102,146,393,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,4,16,27,100,61073,53337,83,49961,2774,130,389,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,4,17,147,101,60856,53381,38,49844,2944,174,381,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,4,18,44,102,65070,57341,20,53992,2745,193,390,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,4,19,178,103,65835,57440,25,54271,2520,92,531,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,4,20,61,104,60001,52041,125,48707,2668,135,406,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+original,4,0,61,105,292740,283114,12,275877,6126,98,1000,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,5,1,29,111,62571,54291,12,51014,2726,100,438,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,5,2,188,112,66460,59000,65,55690,2862,31,352,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,5,3,46,113,64079,56456,11,52781,3183,98,382,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,5,4,136,114,62956,55197,73,51848,2840,56,380,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,5,5,63,115,64168,56271,65,53026,2711,38,430,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,5,6,167,116,69504,61804,89,58361,2768,82,503,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,5,7,80,117,65912,58081,10,54843,2634,167,427,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,5,8,198,118,62968,54923,93,51589,2704,105,432,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,5,9,14,119,61036,53313,87,49561,3174,88,403,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,5,10,146,120,61464,53478,94,50146,2579,183,475,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,5,11,31,121,63288,55605,57,52217,2803,73,455,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,5,12,177,122,66428,58467,12,54947,2985,67,455,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,5,13,48,123,69909,61899,18,58633,2654,69,524,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,5,14,125,124,62535,54737,82,50729,3391,123,411,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,5,15,65,125,62313,54575,94,51220,2775,48,437,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,5,16,156,126,67177,59511,17,55951,2934,173,435,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,5,17,82,127,73000,64863,93,61544,2709,86,430,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,5,18,187,128,63359,55865,21,52018,3372,74,380,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,5,19,16,129,61617,53754,62,50054,3185,85,368,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,5,20,135,130,62291,54390,15,51086,2783,73,433,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+original,5,0,135,131,216659,206725,7,199185,6259,59,1215,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+
+Coût isolé en 1080p · µs pour cinq passages, séquentiel puis par bandes
+GM_PLAIN [2959, 989, 930, 907, 911]
+GM_COST Exposure [79621, 81768, 78905, 79239, 78514] [15972, 11401, 11584, 11566, 13637]
+GM_COST Contrast [81280, 80447, 80759, 81440, 80386] [11670, 11847, 13786, 11723, 11791]
+GM_COST Temperature [79174, 79890, 78462, 79698, 78515] [11495, 11467, 11597, 13807, 11631]
+GM_COST Saturation [88988, 88450, 87482, 88381, 87836] [12882, 12787, 12833, 12785, 12777]
+GM_COST Vignette [81069, 81451, 80718, 81116, 80641] [12023, 11751, 11857, 12102, 11783]
+GM_COST Shadows [111748, 111660, 111137, 111673, 111153] [16072, 15999, 16123, 16284, 16118]
+GM_COST Highlights [114992, 114443, 113418, 115577, 119585] [16490, 20012, 16322, 16400, 20250]
+GM_COST BlackPoint [95320, 95149, 94271, 95425, 94357] [13732, 13750, 17165, 13678, 13706]
+GM_COST Vibrance [112540, 112924, 112308, 112880, 112205] [16124, 16066, 16259, 19872, 16057]
+GM_COST Tint [106820, 106386, 106009, 106922, 105968] [15335, 15251, 18665, 15350, 15390]
+GM_COST Hue [112188, 112408, 111766, 112401, 111417] [16129, 16039, 16170, 16015, 16068]
+GM_COST SplitTone [112791, 112163, 112073, 112181, 110752] [19405, 16151, 16133, 15976, 16047]
+GM_COST Silver [114652, 114245, 113514, 113824, 113155] [16335, 16391, 16456, 16319, 16371]
+GM_COST Sepia [110204, 107614, 107108, 108473, 109228] [15550, 15405, 15445, 15431, 15496]
+GM_COST Bleach [120209, 119722, 118895, 120497, 118951] [17130, 17232, 17268, 17207, 17119]
+GM_COST Grain [111746, 113106, 112576, 111672, 111140] [16273, 15942, 15981, 16100, 15950]
+GM_COST Dust [91310, 91332, 90937, 92045, 90994] [13436, 13637, 13586, 13363, 13513]
+GM_COST LightLeak [109564, 110202, 109209, 114396, 110250] [15581, 16330, 16037, 19146, 16388]
+GM_COST Flare [90056, 90205, 89463, 89967, 89466] [15466, 13322, 13366, 13350, 13373]
+GM_COST Letterbox [95228, 95170, 94759, 95202, 94874] [13699, 14099, 13856, 13646, 13767]
+GM_COST Scanlines [89235, 89292, 88490, 88569, 87800] [12895, 12698, 13029, 12761, 13488]
+GM_COST Halftone [130907, 130899, 130501, 130777, 131906] [18756, 18544, 21812, 18477, 18776]
+GM_COST Posterize [114163, 114560, 115000, 115511, 114792] [16595, 16423, 16498, 20199, 16439]
+GM_COST Rise [100897, 101097, 100462, 102009, 101540] [18887, 17685, 17276, 16900, 20959]
+GM_COST Drift [129209, 129609, 128259, 128657, 128083] [19033, 18917, 19299, 18881, 18945]
+GM_COST PushIn [129051, 128532, 127966, 128531, 127949] [18760, 18808, 18735, 18919, 19067]
+GM_COST PullOut [128609, 128835, 127799, 128589, 127836] [18959, 18909, 18844, 23060, 18767]
+GM_COST Pop [128394, 128404, 127854, 128232, 128313] [18765, 19399, 18916, 19017, 18867]
+GM_COST SlideIn [101358, 101274, 100113, 101644, 100562] [17725, 17041, 17254, 17084, 19607]
+GM_COST SlideOut [101900, 101442, 100757, 101435, 99991] [17233, 17896, 17419, 18240, 17228]
+GM_COST Drop [129991, 128722, 128729, 129384, 129741] [18814, 18967, 19357, 19049, 19150]
+GM_COST Pulse [128677, 129564, 128579, 129467, 128330] [18879, 18768, 18815, 23169, 18747]
+GM_COST Float [129995, 129422, 128366, 128812, 128321] [18805, 18778, 18704, 18755, 18999]
+GM_COST Shake [128530, 129135, 128047, 128531, 127764] [19068, 18784, 18869, 23308, 18929]
+GM_COST KenBurns [128479, 128761, 128626, 128730, 128283] [18846, 19073, 18752, 18969, 18901]
+
+Essai complémentaire UHD, ordre A B B A. A désigne la 0.11.1, B la 0.12.0.
+
+Passage 1 · A · microsecondes
+qualite,passage,saut,image,requete,qt_vers_frameSwapped_us,file_vers_publication_us,attente_file_us,lecture_image_us,autre_rendu_us,attente_interface_us,publication_us,driver_sha256
+proxy,1,1,43,7,63273,55408,65,51514,3376,41,412,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,1,2,194,8,61675,54097,16,50686,2893,73,429,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,1,3,60,9,67834,60093,83,56665,2795,79,471,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,1,4,142,10,66403,58696,91,54766,3264,127,448,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,1,5,77,11,63377,54948,96,50852,3379,105,516,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,1,6,173,12,65199,57294,109,53965,2619,88,513,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,1,7,11,13,70443,62824,12,59211,3049,65,486,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,1,8,204,14,69018,61324,37,57779,2892,165,450,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,1,9,28,15,60245,52638,18,49411,2666,58,485,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,1,10,152,16,65691,57547,19,53437,3512,88,491,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,1,11,45,17,63972,56126,13,53005,2662,48,397,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,1,12,183,18,62697,54899,20,51217,3043,95,524,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,1,13,62,19,64097,56473,94,52441,3372,152,413,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,1,14,131,20,65174,57484,11,54285,2691,84,412,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,1,15,79,21,66219,58551,67,54537,3387,110,450,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,1,16,162,22,63933,55996,12,52124,3178,78,603,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,1,17,13,23,61698,52343,68,49061,2663,101,450,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,1,18,193,24,64379,56116,71,50578,2625,162,2680,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,1,19,30,25,63220,55573,88,52223,2798,70,393,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,1,20,141,26,67781,60095,7,56845,2708,37,498,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+original,1,0,141,27,229518,220478,18,213427,5872,94,1067,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,2,1,151,33,63675,55993,83,52708,2576,99,526,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,2,2,81,34,65576,57545,104,54083,2782,123,453,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,2,3,182,35,62269,54310,84,50589,3144,96,396,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,2,4,15,36,61684,53519,17,49864,2994,112,531,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,2,5,130,37,65228,57382,70,53663,3066,150,433,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,2,6,32,38,63708,55932,81,52660,2678,96,417,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,2,7,161,39,62689,54977,97,51665,2675,114,426,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,2,8,49,40,59063,51442,29,47973,2867,70,502,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,2,9,192,41,68141,60120,89,56920,2633,93,384,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,2,10,66,42,62329,54590,12,51154,2870,108,446,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,2,11,140,43,65121,57132,91,53684,2808,161,388,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,2,12,83,44,66028,58242,86,54068,3434,170,484,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,2,13,171,45,61558,53979,13,50875,2562,100,428,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,2,14,17,46,64756,56656,81,52986,2957,93,538,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,2,15,202,47,76217,68079,82,64700,2783,130,384,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,2,16,34,48,63458,55238,70,51981,2664,75,447,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,2,17,150,49,63062,54834,6,50626,3587,96,518,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,2,18,51,50,61090,53415,14,50123,2696,171,410,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,2,19,181,51,59986,51908,17,48586,2755,89,461,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,2,20,68,52,65597,57640,75,52754,3973,86,752,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+original,2,0,68,53,220404,206991,9,198807,7214,138,823,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,3,1,36,59,66891,59083,72,55053,3357,173,427,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,3,2,191,60,66840,58797,14,54612,3652,48,471,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,3,3,53,61,62375,54539,16,51134,2909,53,427,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,3,4,139,62,64242,56374,90,53100,2593,150,441,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,3,5,70,63,65364,57397,14,54219,2610,75,478,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,3,6,170,64,61625,53854,39,50327,3004,55,429,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,3,7,87,65,61149,53493,16,49668,3226,38,544,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,3,8,201,66,64699,56946,66,53654,2759,52,414,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,3,9,21,67,63622,55948,18,52285,3068,112,464,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,3,10,149,68,63171,55274,15,51317,3269,126,546,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,3,11,38,69,62777,54767,109,50957,3236,52,413,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,3,12,180,70,69082,61195,45,57221,3370,92,467,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,3,13,55,71,63010,55211,9,51824,2888,58,432,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,3,14,128,72,65992,58351,17,54404,3463,50,416,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,3,15,72,73,68612,60894,11,57773,2647,89,373,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,3,16,159,74,62845,54998,86,51938,2440,80,453,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,3,17,89,75,64508,56551,13,52520,3414,104,499,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,3,18,190,76,64228,56655,22,53419,2732,45,437,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,3,19,23,77,64807,57383,17,53519,3296,77,474,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,3,20,138,78,66143,58240,10,55091,2557,179,402,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+original,3,0,138,79,220102,211444,91,202258,8253,45,796,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,4,1,148,85,61788,54225,24,49952,3649,153,446,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,4,2,74,86,61551,54014,12,50889,2656,60,396,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,4,3,179,87,73762,66091,90,62291,3041,104,564,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,4,4,8,88,64994,57021,90,53361,3032,80,457,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,4,5,127,89,63879,55971,72,52686,2658,95,460,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,4,6,25,90,59606,51933,8,48330,3023,89,483,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,4,7,158,91,62578,54517,20,50555,3350,71,520,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,4,8,42,92,63439,55249,16,51342,3272,186,432,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,4,9,189,93,64201,56242,15,52854,2888,88,397,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,4,10,59,94,67425,59799,85,55533,3647,35,499,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,4,11,137,95,65968,57981,13,54599,2804,72,493,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,4,12,76,96,66752,58903,21,55440,2755,96,591,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,4,13,168,97,76983,69536,16,65317,3569,142,492,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,4,14,10,98,66602,58453,12,54536,3376,86,443,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,4,15,199,99,63325,55474,83,51993,2744,169,484,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,4,16,27,100,60628,52908,74,49681,2612,77,464,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,4,17,147,101,61870,54167,6,50275,3370,99,416,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,4,18,44,102,72441,64614,10,60565,3458,48,532,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,4,19,178,103,64795,56918,10,53823,2565,131,389,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,4,20,61,104,60626,52720,97,49142,2912,94,474,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+original,4,0,61,105,291768,282774,19,274114,7469,150,1022,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,5,1,29,111,64423,56470,21,50273,3362,147,2666,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,5,2,188,112,68248,56854,67,53664,2583,105,435,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,5,3,46,113,63151,55342,8,51838,2857,90,548,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,5,4,136,114,62669,54464,7,50625,3279,163,390,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,5,5,63,115,62035,54025,85,50333,3031,92,483,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,5,6,167,116,64355,56326,32,53065,2676,114,438,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,5,7,80,117,65818,57707,103,53665,3321,57,560,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,5,8,198,118,62544,54831,20,51356,2956,77,421,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,5,9,14,119,59523,51965,19,48752,2643,90,461,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,5,10,146,120,61336,53432,35,49636,3148,185,428,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,5,11,31,121,63284,55518,88,51467,3415,68,479,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,5,12,177,122,65384,57577,67,54253,2727,91,438,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,5,13,48,123,67154,59345,86,55898,2806,132,423,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,5,14,125,124,63255,55549,99,51718,3251,94,387,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,5,15,65,125,63643,55955,82,51890,3489,53,440,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,5,16,156,126,68443,60571,68,56991,2885,91,535,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,5,17,82,127,64648,56778,94,52943,3241,111,388,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,5,18,187,128,62997,55265,75,52059,2626,94,410,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,5,19,16,129,62114,53931,116,50113,3177,146,379,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,5,20,135,130,62613,54446,19,50387,3432,132,476,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+original,5,0,135,131,216092,207092,12,198595,6923,103,1458,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+
+Passage 2 · B · microsecondes
+qualite,passage,saut,image,requete,qt_vers_frameSwapped_us,file_vers_publication_us,attente_file_us,lecture_image_us,autre_rendu_us,attente_interface_us,publication_us,driver_sha256
+proxy,1,1,43,7,62685,54908,45,51542,2789,97,435,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,1,2,194,8,61398,53842,31,50635,2596,151,428,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,1,3,60,9,66772,59071,19,55075,3432,91,454,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,1,4,142,10,64396,56430,51,53097,2719,188,374,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,1,5,77,11,71444,63922,54,59920,3479,34,434,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,1,6,173,12,63582,56019,87,52540,2835,79,477,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,1,7,11,13,64770,56886,69,53550,2680,89,497,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,1,8,204,14,71084,59441,85,56167,2617,145,426,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,1,9,28,15,59985,51839,16,48599,2609,137,478,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,1,10,152,16,65037,56985,89,52872,3446,156,421,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,1,11,45,17,68011,60313,84,57081,2652,80,416,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,1,12,183,18,64137,56261,80,52220,3467,71,422,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,1,13,62,19,59941,52212,84,49096,2554,29,449,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,1,14,131,20,65916,58327,17,55307,2551,98,353,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,1,15,79,21,62743,54941,8,51236,3167,72,457,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,1,16,162,22,63902,56190,69,52623,2910,111,477,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,1,17,13,23,59612,51977,76,48061,3387,40,413,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,1,18,193,24,60700,52660,13,49559,2606,85,397,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,1,19,30,25,61146,53337,9,50114,2686,92,435,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,1,20,141,26,64625,56846,11,52767,3559,87,421,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+original,1,0,141,27,231001,222347,14,215502,5551,57,1223,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,2,1,151,33,63866,56260,11,53057,2731,67,393,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,2,2,81,34,66144,58480,11,54930,3095,50,394,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,2,3,182,35,63473,55733,8,52568,2647,41,469,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,2,4,15,36,61387,53516,7,50292,2662,105,450,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,2,5,130,37,65517,57621,102,53171,3778,65,504,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,2,6,32,38,65793,58271,72,53985,3615,86,513,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,2,7,161,39,63259,55366,13,51844,2889,150,470,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,2,8,49,40,59817,51824,55,47639,3519,131,480,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,2,9,192,41,67765,60250,17,57058,2612,121,442,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,2,10,66,42,62555,54862,7,51469,2716,162,508,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,2,11,140,43,65758,58062,7,54491,3049,90,424,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,2,12,83,44,66658,58665,101,55512,2573,87,392,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,2,13,171,45,63000,55143,83,51869,2680,76,435,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,2,14,17,46,62550,54483,23,50767,3188,67,438,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,2,15,202,47,67605,59606,19,56236,2778,100,472,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,2,16,34,48,64200,56097,8,52639,2915,74,460,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,2,17,150,49,64224,56464,12,52385,3492,124,451,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,2,18,51,50,60414,52625,19,49293,2929,26,357,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,2,19,181,51,59710,51888,8,48401,2787,183,508,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,2,20,68,52,74006,66250,18,62780,2889,142,420,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+original,2,0,68,53,215224,206296,98,198518,6600,88,992,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,3,1,36,59,67193,59612,64,55556,3378,117,497,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,3,2,191,60,66528,58647,10,54508,3619,84,425,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,3,3,53,61,62694,55006,99,51026,3419,65,397,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,3,4,139,62,63138,55434,74,52142,2726,108,383,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,3,5,70,63,73454,65736,20,62367,2842,125,381,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,3,6,170,64,61916,54104,84,50716,2759,68,477,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,3,7,87,65,62341,54449,18,50757,3084,133,457,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,3,8,201,66,63461,55975,20,52670,2689,169,426,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,3,9,21,67,64339,56642,6,52509,3634,58,434,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,3,10,149,68,63028,55515,37,51485,3533,90,369,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,3,11,38,69,60773,52587,11,49325,2728,60,463,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,3,12,180,70,69963,62498,9,59294,2638,161,395,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,3,13,55,71,63051,55241,6,51969,2627,89,550,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,3,14,128,72,63973,55812,6,52587,2688,137,394,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,3,15,72,73,69221,61241,25,58162,2532,59,462,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,3,16,159,74,61911,53969,18,50215,3102,103,531,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,3,17,89,75,63844,56016,18,52825,2656,158,359,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,3,18,190,76,65517,57624,10,54462,2661,64,426,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,3,19,23,77,65361,57885,76,54118,3149,167,375,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,3,20,138,78,65013,57353,11,54142,2593,176,431,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+original,3,0,138,79,220565,211820,81,202487,8228,75,948,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,4,1,148,85,60614,53144,27,49833,2815,61,408,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,4,2,74,86,60731,53067,25,49499,3037,89,417,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,4,3,179,87,66045,58408,96,54111,3626,138,436,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,4,4,8,88,64440,56274,9,51708,3722,146,689,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,4,5,127,89,63921,56102,81,52797,2694,125,404,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,4,6,25,90,60861,53172,73,49963,2631,59,445,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,4,7,158,91,61404,53843,8,49891,3370,139,434,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,4,8,42,92,63613,55866,16,52604,2729,136,380,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,4,9,189,93,65767,57985,86,53817,3521,90,471,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,4,10,59,94,65947,57806,15,54538,2723,94,436,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,4,11,137,95,64011,56064,42,52142,3325,153,401,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,4,12,76,96,61396,53847,13,50606,2709,94,424,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,4,13,168,97,69775,61547,90,57427,3439,83,507,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,4,14,10,98,65304,57603,13,54362,2767,70,391,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,4,15,199,99,64170,56254,93,52950,2688,99,424,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,4,16,27,100,61018,53360,91,49626,3013,98,531,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,4,17,147,101,61839,53776,72,50296,2779,89,540,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,4,18,44,102,64172,56281,79,52570,3103,160,369,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,4,19,178,103,64273,56554,25,53307,2636,155,430,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,4,20,61,104,66545,53142,91,49825,2658,127,441,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+original,4,0,61,105,294485,284872,81,276819,6889,96,986,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,5,1,29,111,61767,53914,27,50647,2796,78,366,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,5,2,188,112,64218,56471,68,52725,3228,78,372,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,5,3,46,113,64006,56208,103,52757,2758,119,471,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,5,4,136,114,62955,55258,95,51228,3433,67,435,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,5,5,63,115,65107,57057,13,53060,3466,63,454,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,5,6,167,116,65704,58081,16,54960,2569,74,462,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,5,7,80,117,64755,56910,18,53414,3012,75,391,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,5,8,198,118,62600,54626,90,51313,2651,79,493,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,5,9,14,119,60096,52206,94,48902,2710,100,400,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,5,10,146,120,61410,53654,33,50200,2842,155,423,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,5,11,31,121,72555,64782,35,61510,2752,90,394,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,5,12,177,122,64120,56317,65,52981,2696,155,419,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,5,13,48,123,67619,59779,6,56606,2674,121,371,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,5,14,125,124,61838,54288,76,51099,2646,56,410,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,5,15,65,125,64113,56328,20,52210,3267,214,617,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,5,16,156,126,66792,59245,91,55941,2679,86,448,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,5,17,82,127,65586,57739,11,53535,3714,67,411,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,5,18,187,128,63639,55744,12,52560,2700,84,387,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,5,19,16,129,63485,55838,12,52529,2782,75,439,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,5,20,135,130,62664,54677,12,51564,2648,68,385,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+original,5,0,135,131,215056,205647,90,197630,6659,114,1153,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+
+Passage 3 · B · microsecondes
+qualite,passage,saut,image,requete,qt_vers_frameSwapped_us,file_vers_publication_us,attente_file_us,lecture_image_us,autre_rendu_us,attente_interface_us,publication_us,driver_sha256
+proxy,1,1,43,7,63228,55245,27,52022,2717,85,393,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,1,2,194,8,61451,53589,14,49907,3186,65,417,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,1,3,60,9,67340,59793,86,56245,2789,102,570,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,1,4,142,10,64980,56989,80,53187,3173,94,454,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,1,5,77,11,63075,55059,15,51719,2786,178,361,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,1,6,173,12,62534,54510,67,51206,2657,79,500,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,1,7,11,13,66075,58054,53,54791,2702,81,426,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,1,8,204,14,70367,62577,80,59488,2572,88,348,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,1,9,28,15,61693,53854,7,49864,3402,119,462,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,1,10,152,16,64991,57046,54,53019,3395,151,427,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,1,11,45,17,66545,58742,13,54886,3339,160,343,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,1,12,183,18,61155,53327,11,50044,2702,160,409,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,1,13,62,19,61540,53473,54,50165,2725,149,379,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,1,14,131,20,65851,58008,11,54572,2873,84,468,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,1,15,79,21,64886,56718,84,53172,2857,198,407,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,1,16,162,22,63916,55791,93,51885,3221,154,438,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,1,17,13,23,60578,52692,37,48566,3527,93,468,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,1,18,193,24,59181,51446,67,48131,2603,186,459,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,1,19,30,25,63063,55303,11,51853,2905,150,384,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,1,20,141,26,65358,57386,19,54020,2852,127,368,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+original,1,0,141,27,232840,224010,24,214693,7731,151,1411,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,2,1,151,33,63415,55469,10,52324,2627,71,436,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,2,2,81,34,63814,55752,67,52153,3064,73,394,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,2,3,182,35,60277,52568,70,49369,2709,36,384,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,2,4,15,36,62665,54981,91,51681,2705,89,415,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,2,5,130,37,64349,56405,67,52292,3574,28,443,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,2,6,32,38,62520,54617,71,51365,2731,96,353,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,2,7,161,39,62451,54818,87,51370,2836,178,347,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,2,8,49,40,59043,51177,74,47831,2713,175,384,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,2,9,192,41,67611,59989,18,56790,2745,37,399,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,2,10,66,42,61153,53732,74,50352,2698,147,460,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,2,11,140,43,63573,55660,6,51794,3350,84,426,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,2,12,83,44,65020,57240,10,54073,2666,104,386,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,2,13,171,45,61886,53911,93,50519,2747,60,491,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,2,14,17,46,62352,54552,87,51199,2695,128,443,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,2,15,202,47,65777,58032,100,53853,3536,150,393,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,2,16,34,48,63292,55499,9,51364,3543,150,432,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,2,17,150,49,63626,55797,14,52490,2823,92,378,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,2,18,51,50,61931,54060,69,50575,2860,112,444,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,2,19,181,51,61379,53425,80,49670,3182,126,366,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,2,20,68,52,64340,56510,89,52322,3481,178,439,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+original,2,0,68,53,215447,206589,18,199599,5969,80,923,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,3,1,36,59,66498,58763,16,55645,2620,52,429,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,3,2,191,60,67424,59258,52,56025,2649,87,445,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,3,3,53,61,61982,54085,23,50845,2689,81,447,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,3,4,139,62,63328,55540,16,52150,2759,154,461,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,3,5,70,63,66775,58857,23,55294,2947,151,441,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,3,6,170,64,63053,55111,24,51855,2756,85,390,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,3,7,87,65,61685,53899,24,50588,2755,77,455,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,3,8,201,66,63778,56222,12,52716,3021,75,398,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,3,9,21,67,63502,55495,16,52354,2681,95,349,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,3,10,149,68,62683,54877,11,50886,3452,75,452,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,3,11,38,69,60724,52930,11,49731,2702,59,427,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,3,12,180,70,67222,59263,17,56167,2557,101,421,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,3,13,55,71,63068,55568,56,51498,3541,32,440,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,3,14,128,72,63371,55653,10,52506,2602,42,492,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,3,15,72,73,69057,61133,87,57670,2838,162,376,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,3,16,159,74,60743,53139,17,49765,2870,132,354,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,3,17,89,75,63788,55746,57,52435,2740,178,336,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,3,18,190,76,65176,57431,84,53850,2969,80,447,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,3,19,23,77,64802,57179,11,53506,3026,77,559,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,3,20,138,78,62533,54604,90,51277,2767,70,400,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+original,3,0,138,79,222098,213245,19,204094,8098,158,875,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,4,1,148,85,62548,54532,14,50254,3621,129,514,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,4,2,74,86,61962,54144,13,50144,3400,166,421,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,4,3,179,87,70589,62818,71,59274,2976,51,446,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,4,4,8,88,62415,54962,96,51664,2683,55,464,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,4,5,127,89,71031,63075,91,59526,2839,85,533,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,4,6,25,90,60466,52866,75,48763,3503,99,426,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,4,7,158,91,69869,61937,85,58338,3066,86,362,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,4,8,42,92,62257,54568,31,51249,2820,71,396,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,4,9,189,93,66011,58107,64,54919,2562,75,487,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,4,10,59,94,64717,57138,107,53174,3423,65,369,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,4,11,137,95,61409,53665,9,50413,2754,88,401,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,4,12,76,96,62003,54188,26,51061,2634,94,373,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,4,13,168,97,75505,67608,82,64312,2683,87,443,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,4,14,10,98,65574,57848,89,54479,2711,84,485,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,4,15,199,99,62553,54752,83,51447,2623,150,448,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,4,16,27,100,59761,51933,7,48638,2636,149,502,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,4,17,147,101,62098,54001,82,50148,3325,77,369,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,4,18,44,102,65482,57622,88,54164,2750,89,531,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,4,19,178,103,64334,56648,85,52591,3436,95,440,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,4,20,61,104,62463,50676,8,47370,2757,93,448,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+original,4,0,61,105,292623,283168,98,274096,7698,115,1160,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,5,1,29,111,61612,53972,93,50274,3046,150,409,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,5,2,188,112,64866,57103,84,53891,2676,86,365,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,5,3,46,113,64301,56376,89,53059,2713,90,425,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,5,4,136,114,62571,54559,92,51314,2673,77,403,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,5,5,63,115,62037,54427,27,50525,3129,173,572,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,5,6,167,116,65315,57640,82,53679,3394,91,393,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,5,7,80,117,63839,56001,10,52648,2806,141,396,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,5,8,198,118,65150,57000,82,53603,2727,153,435,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,5,9,14,119,61262,53542,66,49480,3452,96,448,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,5,10,146,120,61050,53313,12,50144,2718,96,343,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,5,11,31,121,62519,54640,68,51257,2702,85,527,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,5,12,177,122,66319,58453,85,54213,3533,152,470,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,5,13,48,123,66129,57968,15,54766,2716,107,364,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,5,14,125,124,62233,54525,69,51395,2545,95,421,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,5,15,65,125,62449,54570,83,51327,2597,137,426,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,5,16,156,126,68167,60311,93,57176,2593,106,342,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,5,17,82,127,63779,56045,104,52809,2715,58,359,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,5,18,187,128,62532,54969,15,51601,2871,66,416,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,5,19,16,129,61124,53388,24,50182,2766,50,365,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+proxy,5,20,135,130,60790,52963,10,49441,2983,117,411,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+original,5,0,135,131,220954,211705,24,204355,6341,76,908,b99a23011243ea90048ebe18518a6b3ffb2e89f36bde91e0d6d200062bdaade5
+
+Passage 4 · A · microsecondes
+qualite,passage,saut,image,requete,qt_vers_frameSwapped_us,file_vers_publication_us,attente_file_us,lecture_image_us,autre_rendu_us,attente_interface_us,publication_us,driver_sha256
+proxy,1,1,43,7,63318,55629,58,52230,2692,191,457,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,1,2,194,8,62185,54101,94,50749,2675,153,429,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,1,3,60,9,67802,60129,71,56019,3541,134,364,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,1,4,142,10,65077,57222,87,53183,3438,81,432,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,1,5,77,11,64156,55958,12,52650,2697,173,426,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,1,6,173,12,63973,56164,87,53117,2418,173,369,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,1,7,11,13,70798,62821,55,59501,2691,83,490,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,1,8,204,14,67609,59766,106,56511,2590,156,403,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,1,9,28,15,60039,52301,99,48927,2706,93,475,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,1,10,152,16,64673,56885,7,53537,2834,91,416,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,1,11,45,17,65600,57656,10,54417,2669,151,409,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,1,12,183,18,61172,53511,116,49968,2785,195,446,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,1,13,62,19,61646,53646,90,50438,2523,96,499,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,1,14,131,20,65777,57859,8,53759,3512,74,506,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,1,15,79,21,63859,56040,86,52066,3430,84,374,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,1,16,162,22,66599,58531,81,52027,2842,131,3449,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,1,17,13,23,60793,51977,71,48587,2765,147,406,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,1,18,193,24,59205,51588,23,47667,3457,42,399,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,1,19,30,25,63477,55691,15,52476,2698,92,409,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,1,20,141,26,65010,57284,74,53226,3465,61,458,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+original,1,0,141,27,228229,219165,75,210562,7277,177,1074,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,2,1,151,33,63083,55179,86,51760,2738,89,506,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,2,2,81,34,64432,56944,71,52947,3482,29,414,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,2,3,182,35,60471,52697,24,49384,2770,71,448,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,2,4,15,36,62082,54167,70,50038,3526,89,443,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,2,5,130,37,64541,56822,15,53310,2856,143,498,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,2,6,32,38,64324,56698,8,52466,3664,84,475,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,2,7,161,39,64063,56379,13,52594,3277,35,459,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,2,8,49,40,60124,52045,19,48550,2788,91,596,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,2,9,192,41,70683,62688,82,59509,2546,65,485,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,2,10,66,42,61908,54077,11,50464,2992,73,537,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,2,11,140,43,64821,56824,13,53473,2802,77,459,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,2,12,83,44,65527,57456,25,54294,2639,88,410,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,2,13,171,45,60711,53089,11,49806,2766,87,418,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,2,14,17,46,62627,54712,69,51572,2577,61,432,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,2,15,202,47,64577,56940,21,53763,2641,68,446,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,2,16,34,48,63214,55362,17,52072,2752,153,368,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,2,17,150,49,62888,55373,87,51084,3619,73,509,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,2,18,51,50,61401,54000,12,50741,2827,34,386,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,2,19,181,51,67479,59638,16,56433,2670,75,444,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,2,20,68,52,64356,56558,11,53054,3024,66,403,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+original,2,0,68,53,222348,209143,10,201094,7190,44,804,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,3,1,36,59,69922,61936,72,58555,2775,141,392,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,3,2,191,60,66522,58485,18,55060,2879,152,375,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,3,3,53,61,62308,54413,82,51053,2794,73,410,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,3,4,139,62,62180,54281,12,50979,2806,73,411,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,3,5,70,63,65043,57260,12,53393,3420,77,357,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,3,6,170,64,61480,53643,12,50384,2772,97,378,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,3,7,87,65,62074,54463,11,50235,3581,98,538,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,3,8,201,66,64126,56475,17,53151,2822,77,408,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,3,9,21,67,63871,55831,11,52338,2965,70,446,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,3,10,149,68,65052,56965,12,52986,3416,123,427,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,3,11,38,69,63167,55328,13,52290,2562,78,384,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,3,12,180,70,69300,61121,12,58109,2519,31,450,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,3,13,55,71,62938,55280,12,51974,2879,30,384,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,3,14,128,72,64216,56446,11,52380,3481,130,444,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,3,15,72,73,67968,60171,21,57009,2605,155,380,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,3,16,159,74,65212,57692,17,53702,3434,74,464,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,3,17,89,75,62408,54920,66,51762,2599,100,392,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,3,18,190,76,66046,58110,95,54458,3063,93,400,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,3,19,23,77,64669,57064,65,53873,2675,83,367,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,3,20,138,78,65444,57707,86,54220,2908,92,401,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+original,3,0,138,79,218549,209851,72,202543,5994,113,1129,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,4,1,148,85,62547,54412,10,50395,3555,81,371,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,4,2,74,86,61382,53680,70,50293,2796,87,434,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,4,3,179,87,66817,58686,15,55231,2910,78,452,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,4,4,8,88,62813,55210,65,51979,2608,124,433,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,4,5,127,89,64358,56538,70,53046,2910,89,422,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,4,6,25,90,61376,53343,22,48805,3698,222,595,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,4,7,158,91,61451,53558,32,50143,2725,189,468,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,4,8,42,92,71729,63935,48,60582,2797,80,427,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,4,9,189,93,63978,56282,87,52690,2930,77,498,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,4,10,59,94,64757,57008,28,53771,2763,62,383,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,4,11,137,95,66260,58474,41,55290,2514,208,421,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,4,12,76,96,61587,53746,82,50264,2814,128,458,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,4,13,168,97,67738,59965,89,56573,2696,170,437,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,4,14,10,98,63478,55493,12,52306,2705,85,384,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,4,15,199,99,63697,55959,72,52733,2700,85,368,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,4,16,27,100,61035,53295,108,49444,3222,72,448,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,4,17,147,101,62775,54804,75,51504,2651,108,466,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,4,18,44,102,67024,58573,86,54185,3651,86,564,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,4,19,178,103,63836,56136,84,52912,2659,80,401,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,4,20,61,104,61210,53422,69,49570,3184,87,511,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+original,4,0,61,105,291334,282157,93,273693,7149,47,1175,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,5,1,29,111,63970,56206,28,52829,2833,138,377,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,5,2,188,112,67638,56306,89,52504,3249,81,382,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,5,3,46,113,62565,54856,18,51635,2738,85,380,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,5,4,136,114,61947,54307,36,50670,3083,109,408,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,5,5,63,115,70263,62496,38,59173,2781,93,411,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,5,6,167,116,71799,64010,20,60570,2786,139,495,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,5,7,80,117,64045,56021,74,52673,2680,72,521,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,5,8,198,118,70890,62844,91,59255,2867,77,553,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,5,9,14,119,61528,53925,9,49988,3328,153,446,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,5,10,146,120,62093,54389,9,50530,3397,69,384,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,5,11,31,121,66049,58116,13,54772,2755,89,486,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,5,12,177,122,65661,57887,93,54502,2773,61,457,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,5,13,48,123,67245,59575,10,55559,3523,51,432,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,5,14,125,124,64351,56712,56,53322,2873,49,412,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,5,15,65,125,63562,55636,65,51721,3251,66,533,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,5,16,156,126,68391,60905,9,57751,2617,88,439,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,5,17,82,127,64908,57146,22,53050,3563,84,426,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,5,18,187,128,64647,57009,6,53924,2589,76,413,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,5,19,16,129,62572,54854,12,50780,3489,109,464,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+proxy,5,20,135,130,64007,56190,58,52018,3593,93,427,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
+original,5,0,135,131,214530,206009,10,198884,6237,59,818,2059d9a7200f06cc698c3e5482a41a614b378168a87f2194300467966e20866e
